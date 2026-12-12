@@ -1,0 +1,37 @@
+$ docker compose exec -T postgres psql -U postgres -d botoev_5 -f /scripts/01_schema.sql
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+INSERT 0 0
+INSERT 0 0
+INSERT 0 0
+INSERT 0 0
+INSERT 0 0
+INSERT 0 0
+INSERT 0 0
+INSERT 0 0
+CREATE EXTENSION
+ANALYZE
+    relation    | count 
+----------------+-------
+ departments    |     1
+ student_groups |     1
+ teachers       |     1
+ disciplines    |     1
+ students       |    30
+ grade_sheets   | 20000
+ timetable      |     1
+(7 rows)
+
+psql:/scripts/01_schema.sql:5: NOTICE:  relation "departments" already exists, skipping
+psql:/scripts/01_schema.sql:10: NOTICE:  relation "student_groups" already exists, skipping
+psql:/scripts/01_schema.sql:15: NOTICE:  relation "teachers" already exists, skipping
+psql:/scripts/01_schema.sql:20: NOTICE:  relation "disciplines" already exists, skipping
+psql:/scripts/01_schema.sql:26: NOTICE:  relation "students" already exists, skipping
+psql:/scripts/01_schema.sql:34: NOTICE:  relation "grade_sheets" already exists, skipping
+psql:/scripts/01_schema.sql:44: NOTICE:  relation "timetable" already exists, skipping
+psql:/scripts/01_schema.sql:60: NOTICE:  extension "pg_buffercache" already exists, skipping

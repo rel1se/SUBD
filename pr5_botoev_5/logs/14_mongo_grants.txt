@@ -1,0 +1,29 @@
+Выдача роли read пользователю botoev_reader
+{
+  ok: 1
+}
+Выдача роли readWrite пользователю botoev_writer
+{
+  ok: 1
+}
+Фактически назначенные роли
+[
+  {
+    user: 'botoev_reader',
+    roles: [
+      {
+        role: 'read',
+        db: 'botoev_5'
+      }
+    ]
+  },
+  {
+    user: 'botoev_writer',
+    roles: [
+      {
+        role: 'readWrite',
+        db: 'botoev_5'
+      }
+    ]
+  }
+]

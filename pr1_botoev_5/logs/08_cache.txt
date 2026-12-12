@@ -1,0 +1,32 @@
+Сессия A
+SELECT count(*),sum(grade) FROM grade_sheets;
+ count |  sum  
+-------+-------
+ 20000 | 70000
+(1 row)
+
+
+Сессия A
+SELECT c.relname,count(*) AS cached_pages,
+count(*) FILTER (WHERE b.isdirty) AS dirty_pages
+FROM pg_buffercache b JOIN pg_class c
+ON b.relfilenode=pg_relation_filenode(c.oid)
+AND b.reltablespace=COALESCE(NULLIF(c.reltablespace,0),
+(SELECT dattablespace FROM pg_database WHERE datname=current_database()))
+WHERE b.reldatabase=(SELECT oid FROM pg_database WHERE datname=current_database())
+AND b.relforknumber=0 AND c.relname IN ('students','grade_sheets')
+GROUP BY c.relname ORDER BY c.relname;
+   relname    | cached_pages | dirty_pages 
+--------------+--------------+-------------
+ grade_sheets |          128 |         128
+ students     |            1 |           1
+(2 rows)
+
+
+Сессия A
+SELECT * FROM pg_stat_bgwriter;
+ buffers_clean | maxwritten_clean | buffers_alloc |          stats_reset          
+---------------+------------------+---------------+-------------------------------
+             0 |                0 |          3155 | 2026-11-28 10:19:38.533471+00
+(1 row)
+

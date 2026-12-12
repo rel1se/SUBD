@@ -1,0 +1,69 @@
+Сессия A
+BEGIN;
+BEGIN
+UPDATE students SET status='academic_leave' WHERE id=3;
+UPDATE 1
+
+Сессия B
+SELECT application_name,state,wait_event_type,wait_event,
+left(query,85) AS query FROM pg_stat_activity
+WHERE application_name IN ('pr1_A','pr1_B') ORDER BY application_name;
+ application_name |        state        | wait_event_type | wait_event |                            query                            
+------------------+---------------------+-----------------+------------+-------------------------------------------------------------
+ pr1_A            | idle in transaction | Client          | ClientRead | UPDATE students SET status='academic_leave' WHERE id=3;
+ pr1_B            | active              |                 |            | SELECT application_name,state,wait_event_type,wait_event,\r+
+                  |                     |                 |            | left(query,85) AS query FR
+(2 rows)
+
+
+Сессия B
+SELECT locktype,relation::regclass,mode,granted FROM pg_locks
+WHERE pid=(SELECT pid FROM pg_stat_activity WHERE application_name='pr1_A')
+ORDER BY locktype,mode;
+   locktype    |   relation    |       mode       | granted 
+---------------+---------------+------------------+---------
+ relation      | students_pkey | RowExclusiveLock | t
+ relation      | students      | RowExclusiveLock | t
+ transactionid |               | ExclusiveLock    | t
+ virtualxid    |               | ExclusiveLock    | t
+(4 rows)
+
+
+Сессия A
+SELECT application_name,state,wait_event_type,wait_event,
+pg_blocking_pids(pid) AS blockers FROM pg_stat_activity
+WHERE application_name IN ('pr1_A','pr1_B') ORDER BY application_name;
+ application_name | state  | wait_event_type |  wait_event   | blockers 
+------------------+--------+-----------------+---------------+----------
+ pr1_A            | active |                 |               | {}
+ pr1_B            | active | Lock            | transactionid | {333}
+(2 rows)
+
+
+Сессия A
+SELECT a.application_name,l.locktype,l.mode,l.granted
+FROM pg_locks l JOIN pg_stat_activity a USING(pid)
+WHERE a.application_name IN ('pr1_A','pr1_B') AND l.locktype IN ('tuple','transactionid')
+ORDER BY a.application_name,l.granted,l.locktype;
+ application_name |   locktype    |     mode      | granted 
+------------------+---------------+---------------+---------
+ pr1_A            | transactionid | ExclusiveLock | t
+ pr1_B            | transactionid | ShareLock     | f
+ pr1_B            | transactionid | ExclusiveLock | t
+ pr1_B            | tuple         | ExclusiveLock | t
+(4 rows)
+
+
+Сессия A
+ROLLBACK;
+ROLLBACK
+
+Сессия B
+BEGIN;
+BEGIN
+UPDATE students SET status='graduated' WHERE id=3;
+UPDATE 1
+
+Сессия B
+ROLLBACK;
+ROLLBACK

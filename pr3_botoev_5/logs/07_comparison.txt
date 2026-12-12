@@ -1,0 +1,3 @@
+November PostgreSQL = 4.00; MongoDB = 4.00
+Empty period PostgreSQL = 0; MongoDB = 0.00
+PASS: both metrics match; 3 grades checked.

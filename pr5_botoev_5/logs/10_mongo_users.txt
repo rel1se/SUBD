@@ -1,0 +1,20 @@
+[
+  {
+    user: 'botoev_reader',
+    roles: [
+      {
+        role: 'read',
+        db: 'botoev_5'
+      }
+    ]
+  },
+  {
+    user: 'botoev_writer',
+    roles: [
+      {
+        role: 'readWrite',
+        db: 'botoev_5'
+      }
+    ]
+  }
+]

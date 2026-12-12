@@ -1,0 +1,4840 @@
+{
+  "host": "ed61c2497faf",
+  "version": "8.0.38",
+  "process": "mongod",
+  "service": [
+    "shard"
+  ],
+  "pid": 1,
+  "uptime": 902,
+  "uptimeMillis": 901649,
+  "uptimeEstimate": 901,
+  "localTime": {
+    "$date": "2026-11-28T10:34:40.337Z"
+  },
+  "asserts": {
+    "regular": 0,
+    "warning": 0,
+    "msg": 0,
+    "user": 199,
+    "tripwire": 0,
+    "rollovers": 0
+  },
+  "batchedDeletes": {
+    "batches": 0,
+    "docs": 0,
+    "stagedSizeBytes": 0,
+    "timeInBatchMillis": 0,
+    "refetchesDueToYield": 0
+  },
+  "catalogStats": {
+    "collections": 7,
+    "capped": 0,
+    "clustered": 0,
+    "timeseries": 0,
+    "views": 0,
+    "internalCollections": 19,
+    "internalViews": 1,
+    "csfle": 0,
+    "queryableEncryption": 0,
+    "systemProfile": 0
+  },
+  "changeStreamPreImages": {
+    "purgingJob": {
+      "totalPass": 91,
+      "docsDeleted": 0,
+      "bytesDeleted": 0,
+      "scannedCollections": 91,
+      "scannedInternalCollections": 0,
+      "maxStartWallTimeMillis": 0,
+      "timeElapsedMillis": 0
+    },
+    "numDocs": 0,
+    "totalBytes": 0,
+    "docsInserted": 0,
+    "storageSize": 4096,
+    "freeStorageSize": 0
+  },
+  "collectionCatalog": {
+    "numScansDueToMissingMapping": 0
+  },
+  "connections": {
+    "current": 14,
+    "available": 25086,
+    "totalCreated": 23,
+    "rejected": 0,
+    "active": 2,
+    "queuedForEstablishment": 0,
+    "establishmentRateLimit": {
+      "rejected": 0,
+      "exempted": 0,
+      "interruptedDueToClientDisconnect": 0
+    },
+    "threaded": 14,
+    "exhaustIsMaster": 0,
+    "exhaustHello": 1,
+    "awaitingTopologyChanges": 1,
+    "loadBalanced": 0
+  },
+  "defaultRWConcern": {
+    "defaultReadConcern": {
+      "level": "local"
+    },
+    "defaultWriteConcern": {
+      "w": "majority",
+      "wtimeout": 0
+    },
+    "defaultWriteConcernSource": "implicit",
+    "defaultReadConcernSource": "implicit",
+    "localUpdateWallClockTime": {
+      "$date": "2026-11-28T10:20:55.166Z"
+    }
+  },
+  "electionMetrics": {
+    "stepUpCmd": {
+      "called": 0,
+      "successful": 0
+    },
+    "priorityTakeover": {
+      "called": 0,
+      "successful": 0
+    },
+    "catchUpTakeover": {
+      "called": 0,
+      "successful": 0
+    },
+    "electionTimeout": {
+      "called": 1,
+      "successful": 1
+    },
+    "freezeTimeout": {
+      "called": 0,
+      "successful": 0
+    },
+    "numStepDownsCausedByHigherTerm": 0,
+    "numCatchUps": 0,
+    "numCatchUpsSucceeded": 0,
+    "numCatchUpsAlreadyCaughtUp": 0,
+    "numCatchUpsSkipped": 1,
+    "numCatchUpsTimedOut": 0,
+    "numCatchUpsFailedWithError": 0,
+    "numCatchUpsFailedWithNewTerm": 0,
+    "numCatchUpsFailedWithReplSetAbortPrimaryCatchUpCmd": 0,
+    "averageCatchUpOps": 0
+  },
+  "extra_info": {
+    "note": "fields vary by platform",
+    "user_time_us": 6584147,
+    "system_time_us": 1651569,
+    "maximum_resident_set_kb": 256664,
+    "input_blocks": 335392,
+    "output_blocks": 17960,
+    "page_reclaims": 28978,
+    "page_faults": 80,
+    "voluntary_context_switches": 73576,
+    "involuntary_context_switches": 45,
+    "threads": 90,
+    "pressure": {
+      "memory": {
+        "some": {
+          "totalMicros": 93266
+        },
+        "full": {
+          "totalMicros": 93263
+        }
+      },
+      "cpu": {
+        "some": {
+          "totalMicros": 2376506
+        },
+        "full": {
+          "totalMicros": 0
+        }
+      },
+      "io": {
+        "some": {
+          "totalMicros": 6583106
+        },
+        "full": {
+          "totalMicros": 6380936
+        }
+      }
+    }
+  },
+  "featureCompatibilityVersion": {
+    "major": 8,
+    "minor": 0,
+    "transitioning": 0
+  },
+  "fle": {
+    "indexTypeStats": {
+      "unindexed": 0,
+      "equality": 0,
+      "range": 0,
+      "rangePreview": 0
+    },
+    "operationCounters": {
+      "inserts": 0,
+      "finds": 0,
+      "updates": 0,
+      "deletes": 0
+    }
+  },
+  "flowControl": {
+    "enabled": true,
+    "targetRateLimit": 1000000000,
+    "timeAcquiringMicros": 0,
+    "locksPerKiloOp": 0,
+    "sustainerRate": 0,
+    "isLagged": false,
+    "isLaggedCount": 0,
+    "isLaggedTimeMicros": 0
+  },
+  "globalLock": {
+    "totalTime": 902024000,
+    "currentQueue": {
+      "total": 0,
+      "readers": 0,
+      "writers": 0
+    },
+    "activeClients": {
+      "total": 0,
+      "readers": 0,
+      "writers": 0
+    }
+  },
+  "indexBuilds": {
+    "total": 0,
+    "killedDueToInsufficientDiskSpace": 0,
+    "failedDueToDataCorruption": 0,
+    "phases": {
+      "scanCollection": 0,
+      "drainSideWritesTable": 0,
+      "drainSideWritesTablePreCommit": 0,
+      "waitForCommitQuorum": 0,
+      "drainSideWritesTableOnCommit": 0,
+      "processConstraintsViolatonTableOnCommit": 0,
+      "commit": 0,
+      "lastCommittedMillis": 0,
+      "lastTimeBetweenCommitOplogAndCommitMillis": 0,
+      "lastTimeBetweenCommitOplogAndCommitMillisStartupRecovery": 0,
+      "lastTimeBetweenCommitOplogAndCommitMillisRestore": 0,
+      "lastTimeBetweenVoteAndCommitMillis": 0
+    }
+  },
+  "indexBulkBuilder": {
+    "count": 0,
+    "resumed": 0,
+    "filesOpenedForExternalSort": 0,
+    "filesClosedForExternalSort": 0,
+    "spilledRanges": 0,
+    "bytesSpilledUncompressed": 0,
+    "bytesSpilled": 0,
+    "numSorted": 0,
+    "bytesSorted": 0,
+    "memUsage": 0
+  },
+  "indexStats": {
+    "count": 7,
+    "features": {
+      "2d": {
+        "count": 0,
+        "accesses": 0
+      },
+      "2dsphere": {
+        "count": 0,
+        "accesses": 0
+      },
+      "2dsphere_bucket": {
+        "count": 0,
+        "accesses": 0
+      },
+      "collation": {
+        "count": 0,
+        "accesses": 0
+      },
+      "columnstore": {
+        "count": 0,
+        "accesses": 0
+      },
+      "compound": {
+        "count": 0,
+        "accesses": 0
+      },
+      "hashed": {
+        "count": 0,
+        "accesses": 0
+      },
+      "id": {
+        "count": 7,
+        "accesses": 9
+      },
+      "normal": {
+        "count": 0,
+        "accesses": 0
+      },
+      "partial": {
+        "count": 0,
+        "accesses": 0
+      },
+      "prepareUnique": {
+        "count": 0,
+        "accesses": 0
+      },
+      "single": {
+        "count": 0,
+        "accesses": 0
+      },
+      "sparse": {
+        "count": 0,
+        "accesses": 0
+      },
+      "text": {
+        "count": 0,
+        "accesses": 0
+      },
+      "ttl": {
+        "count": 0,
+        "accesses": 0
+      },
+      "unique": {
+        "count": 0,
+        "accesses": 0
+      },
+      "wildcard": {
+        "count": 0,
+        "accesses": 0
+      }
+    }
+  },
+  "internalTransactions": {
+    "started": 0,
+    "retriedTransactions": 0,
+    "retriedCommits": 0,
+    "succeeded": 0
+  },
+  "locks": {
+    "MultiDocumentTransactionsBarrier": {
+      "acquireCount": {
+        "W": 8
+      }
+    },
+    "ReplicationStateTransition": {
+      "acquireCount": {
+        "w": 20481,
+        "W": 2
+      },
+      "acquireWaitCount": {
+        "w": 3,
+        "W": 1
+      },
+      "timeAcquiringMicros": {
+        "w": 67563,
+        "W": 56
+      }
+    },
+    "Global": {
+      "acquireCount": {
+        "r": 21259,
+        "w": 9905,
+        "W": 8
+      }
+    },
+    "Database": {
+      "acquireCount": {
+        "r": 53,
+        "w": 8873,
+        "R": 1,
+        "W": 1
+      }
+    },
+    "Collection": {
+      "acquireCount": {
+        "r": 74,
+        "w": 8859,
+        "W": 9
+      }
+    },
+    "Mutex": {
+      "acquireCount": {
+        "r": 30
+      }
+    },
+    "oplog": {
+      "acquireCount": {
+        "r": 1,
+        "w": 2
+      }
+    }
+  },
+  "logicalSessionRecordCache": {
+    "activeSessionsCount": 2,
+    "sessionsCollectionJobCount": 4,
+    "lastSessionsCollectionJobDurationMillis": 0,
+    "lastSessionsCollectionJobDurationMillisUpdatedTimestamp": {
+      "$date": "2026-11-28T10:34:38.772Z"
+    },
+    "lastSessionsCollectionJobTimestamp": {
+      "$date": "2026-11-28T10:34:38.772Z"
+    },
+    "lastSessionsCollectionJobEntriesRefreshed": 0,
+    "lastSessionsCollectionJobEntriesRefreshedUpdatedTimestamp": {
+      "$date": "2026-11-28T10:34:38.772Z"
+    },
+    "lastSessionsCollectionJobEntriesEnded": 0,
+    "lastSessionsCollectionJobEntriesEndedUpdatedTimestamp": {
+      "$date": "2026-11-28T10:34:38.772Z"
+    },
+    "lastSessionsCollectionJobCursorsClosed": 0,
+    "lastSessionsCollectionJobCursorsClosedUpdatedTimestamp": {
+      "$date": "2026-11-28T10:34:38.772Z"
+    },
+    "transactionReaperJobCount": 4,
+    "lastTransactionReaperJobDurationMillis": 0,
+    "lastTransactionReaperJobDurationUpdatedTimestamp": {
+      "$date": "2026-11-28T10:34:38.772Z"
+    },
+    "lastTransactionReaperJobTimestamp": {
+      "$date": "2026-11-28T10:34:38.772Z"
+    },
+    "lastTransactionReaperJobEntriesCleanedUp": 0,
+    "lastTransactionReaperJobEntriesCleanedUpUpdatedTimestamp": {
+      "$date": "2026-11-28T10:34:38.772Z"
+    },
+    "sessionCatalogSize": 1
+  },
+  "network": {
+    "bytesIn": 44435,
+    "bytesOut": 260315,
+    "physicalBytesIn": 36083,
+    "physicalBytesOut": 260315,
+    "numSlowDNSOperations": 0,
+    "numSlowSSLOperations": 0,
+    "numRequests": 148,
+    "tcpFastOpen": {
+      "kernelSetting": 1,
+      "serverSupported": false,
+      "clientSupported": false,
+      "accepted": 0
+    },
+    "compression": {
+      "snappy": {
+        "compressor": {
+          "bytesIn": 0,
+          "bytesOut": 0
+        },
+        "decompressor": {
+          "bytesIn": 0,
+          "bytesOut": 0
+        }
+      },
+      "zstd": {
+        "compressor": {
+          "bytesIn": 0,
+          "bytesOut": 0
+        },
+        "decompressor": {
+          "bytesIn": 0,
+          "bytesOut": 0
+        }
+      },
+      "zlib": {
+        "compressor": {
+          "bytesIn": 0,
+          "bytesOut": 0
+        },
+        "decompressor": {
+          "bytesIn": 0,
+          "bytesOut": 0
+        }
+      }
+    },
+    "ingressRequestRateLimiter": {
+      "rejectedAdmissions": 0,
+      "successfulAdmissions": 148,
+      "exemptedAdmissions": 0,
+      "attemptedAdmissions": 148,
+      "totalAvailableTokens": 9223372036854776000
+    },
+    "serviceExecutors": {
+      "passthrough": {
+        "threadsRunning": 14,
+        "clientsInTotal": 14,
+        "clientsRunning": 14,
+        "clientsWaitingForData": 0
+      },
+      "inline": {
+        "threadsRunning": 0,
+        "clientsInTotal": 0,
+        "clientsRunning": 0,
+        "clientsWaitingForData": 0
+      }
+    },
+    "listenerProcessingTime": {
+      "durationMicros": 4498
+    },
+    "connsRejectedDueToMaxPendingProxyProtocolHeader": 0
+  },
+  "opLatencies": {
+    "commands": {
+      "latency": 120806,
+      "ops": 124,
+      "queryableEncryptionLatencyMicros": 0
+    },
+    "reads": {
+      "latency": 19689,
+      "ops": 14,
+      "queryableEncryptionLatencyMicros": 0
+    },
+    "writes": {
+      "latency": 97374,
+      "ops": 8,
+      "queryableEncryptionLatencyMicros": 0
+    },
+    "transactions": {
+      "latency": 0,
+      "ops": 0,
+      "queryableEncryptionLatencyMicros": 0
+    }
+  },
+  "opWorkingTime": {
+    "commands": {
+      "latency": 110000,
+      "ops": 124,
+      "queryableEncryptionLatencyMicros": 0
+    },
+    "reads": {
+      "latency": 15000,
+      "ops": 14,
+      "queryableEncryptionLatencyMicros": 0
+    },
+    "writes": {
+      "latency": 95000,
+      "ops": 8,
+      "queryableEncryptionLatencyMicros": 0
+    },
+    "transactions": {
+      "latency": 0,
+      "ops": 0,
+      "queryableEncryptionLatencyMicros": 0
+    }
+  },
+  "opcounters": {
+    "insert": 2,
+    "query": 42,
+    "update": 19,
+    "delete": 0,
+    "getmore": 0,
+    "command": 220
+  },
+  "opcountersRepl": {
+    "insert": 0,
+    "query": 0,
+    "update": 0,
+    "delete": 0,
+    "getmore": 0,
+    "command": 0
+  },
+  "oplogTruncation": {
+    "totalTimeProcessingMicros": 0,
+    "processingMethod": "scanning",
+    "truncateMarkersCount": 0,
+    "totalTimeTruncatingMicros": 0,
+    "truncateCount": 0
+  },
+  "oplogTruncationThread": {
+    "interruptCount": 0
+  },
+  "profiler": {
+    "totalWrites": 0,
+    "activeWriters": 0,
+    "totalAbandonedWrites": 0,
+    "dbsPastThreshold": 0
+  },
+  "queryAnalyzers": {
+    "activeCollections": 0,
+    "totalCollections": 0,
+    "totalSampledReadsCount": 0,
+    "totalSampledWritesCount": 0,
+    "totalSampledReadsBytes": 0,
+    "totalSampledWritesBytes": 0
+  },
+  "querySettings": {
+    "count": 0,
+    "size": 0,
+    "rejectCount": 0
+  },
+  "queues": {
+    "execution": {
+      "write": {
+        "out": 0,
+        "available": 12,
+        "totalTickets": 12,
+        "exempt": {
+          "addedToQueue": 0,
+          "removedFromQueue": 0,
+          "queueLength": 0,
+          "startedProcessing": 9786,
+          "processing": 0,
+          "finishedProcessing": 9786,
+          "totalTimeProcessingMicros": 331494,
+          "canceled": 0,
+          "newAdmissions": 176,
+          "totalTimeQueuedMicros": 0
+        },
+        "normalPriority": {
+          "addedToQueue": 0,
+          "removedFromQueue": 0,
+          "queueLength": 0,
+          "startedProcessing": 99,
+          "processing": 0,
+          "finishedProcessing": 99,
+          "totalTimeProcessingMicros": 254372,
+          "canceled": 0,
+          "newAdmissions": 24,
+          "totalTimeQueuedMicros": 0
+        }
+      },
+      "read": {
+        "out": 0,
+        "available": 12,
+        "totalTickets": 12,
+        "exempt": {
+          "addedToQueue": 0,
+          "removedFromQueue": 0,
+          "queueLength": 0,
+          "startedProcessing": 11671,
+          "processing": 0,
+          "finishedProcessing": 11671,
+          "totalTimeProcessingMicros": 2146500,
+          "canceled": 0,
+          "newAdmissions": 2685,
+          "totalTimeQueuedMicros": 0
+        },
+        "normalPriority": {
+          "addedToQueue": 0,
+          "removedFromQueue": 0,
+          "queueLength": 0,
+          "startedProcessing": 67,
+          "processing": 0,
+          "finishedProcessing": 67,
+          "totalTimeProcessingMicros": 10488,
+          "canceled": 0,
+          "newAdmissions": 55,
+          "totalTimeQueuedMicros": 0
+        }
+      },
+      "monitor": {
+        "timesDecreased": 0,
+        "timesIncreased": 0,
+        "totalAmountDecreased": 0,
+        "totalAmountIncreased": 0,
+        "resizeDurationMicros": 8
+      }
+    },
+    "ingress": {
+      "out": 0,
+      "available": 1000000,
+      "totalTickets": 1000000,
+      "exempt": {
+        "addedToQueue": 0,
+        "removedFromQueue": 0,
+        "queueLength": 0,
+        "startedProcessing": 222,
+        "processing": 2,
+        "finishedProcessing": 220,
+        "totalTimeProcessingMicros": 360555019,
+        "canceled": 0,
+        "newAdmissions": 208,
+        "totalTimeQueuedMicros": 0
+      },
+      "normalPriority": {
+        "addedToQueue": 0,
+        "removedFromQueue": 0,
+        "queueLength": 0,
+        "startedProcessing": 52,
+        "processing": 0,
+        "finishedProcessing": 52,
+        "totalTimeProcessingMicros": 151247,
+        "canceled": 0,
+        "newAdmissions": 52,
+        "totalTimeQueuedMicros": 0
+      }
+    },
+    "ingressSessionEstablishment": {
+      "addedToQueue": 0,
+      "removedFromQueue": 0,
+      "interruptedInQueue": 0,
+      "rejectedAdmissions": 0,
+      "exemptedAdmissions": 0,
+      "successfulAdmissions": 0,
+      "attemptedAdmissions": 0,
+      "totalAvailableTokens": 9223372036854776000
+    }
+  },
+  "readConcernCounters": {
+    "afterOpTime": {
+      "accepted": 0,
+      "rejected": 0
+    },
+    "nonTransactionOps": {
+      "none": 11,
+      "noneInfo": {
+        "CWRC": {
+          "local": 0,
+          "available": 0,
+          "majority": 0
+        },
+        "implicitDefault": {
+          "local": 11,
+          "available": 0
+        }
+      },
+      "local": 0,
+      "available": 0,
+      "majority": 1,
+      "snapshot": {
+        "withClusterTime": 0,
+        "withoutClusterTime": 0
+      },
+      "linearizable": 0
+    },
+    "transactionOps": {
+      "none": 0,
+      "noneInfo": {
+        "CWRC": {
+          "local": 0,
+          "majority": 0
+        },
+        "implicitDefault": {
+          "local": 0
+        }
+      },
+      "local": 0,
+      "majority": 0,
+      "snapshot": {
+        "withClusterTime": 0,
+        "withoutClusterTime": 0
+      }
+    }
+  },
+  "readPreferenceCounters": {
+    "executedOnPrimary": {
+      "primary": {
+        "internal": 3,
+        "external": 0
+      },
+      "primaryPreferred": {
+        "internal": 2,
+        "external": 12
+      },
+      "secondary": {
+        "internal": 0,
+        "external": 0
+      },
+      "secondaryPreferred": {
+        "internal": 0,
+        "external": 0
+      },
+      "nearest": {
+        "internal": 2,
+        "external": 0
+      },
+      "tagged": {
+        "internal": 0,
+        "external": 0
+      }
+    },
+    "executedOnSecondary": {
+      "primary": {
+        "internal": 0,
+        "external": 0
+      },
+      "primaryPreferred": {
+        "internal": 0,
+        "external": 0
+      },
+      "secondary": {
+        "internal": 0,
+        "external": 0
+      },
+      "secondaryPreferred": {
+        "internal": 0,
+        "external": 0
+      },
+      "nearest": {
+        "internal": 1,
+        "external": 0
+      },
+      "tagged": {
+        "internal": 0,
+        "external": 0
+      }
+    }
+  },
+  "recoveryOplogApplier": {
+    "numBatches": 0,
+    "numOpsApplied": 0
+  },
+  "repl": {
+    "topologyVersion": {
+      "processId": {
+        "$oid": "6b0aaabaca44f616838f2ccf"
+      },
+      "counter": 6
+    },
+    "hosts": [
+      "localhost:27017"
+    ],
+    "setName": "rs0",
+    "setVersion": 1,
+    "isWritablePrimary": true,
+    "secondary": false,
+    "primary": "localhost:27017",
+    "me": "localhost:27017",
+    "electionId": {
+      "$oid": "7fffffff0000000000000001"
+    },
+    "lastWrite": {
+      "opTime": {
+        "ts": {
+          "$timestamp": {
+            "t": 1795862076,
+            "i": 1
+          }
+        },
+        "t": 1
+      },
+      "lastWriteDate": {
+        "$date": "2026-11-28T10:34:36Z"
+      },
+      "majorityOpTime": {
+        "ts": {
+          "$timestamp": {
+            "t": 1795862076,
+            "i": 1
+          }
+        },
+        "t": 1
+      },
+      "majorityWriteDate": {
+        "$date": "2026-11-28T10:34:36Z"
+      }
+    },
+    "primaryOnlyServices": {},
+    "rbid": 1,
+    "userWriteBlockMode": 1,
+    "userWriteBlockReason": 0,
+    "userWriteBlockModeCounters": {
+      "Unspecified": 0,
+      "ClusterToClusterMigrationInProgress": 0,
+      "DiskUseThresholdExceeded": 0
+    }
+  },
+  "scramCache": {
+    "SCRAM-SHA-1": {
+      "count": 0,
+      "hits": 0,
+      "misses": 0
+    },
+    "SCRAM-SHA-256": {
+      "count": 0,
+      "hits": 0,
+      "misses": 0
+    }
+  },
+  "searchTaskExecutorMetrics": {
+    "mongot": {
+      "diagnosticInfo": {
+        "pool": {
+          "inProgressCount": 0
+        },
+        "queues": {
+          "networkInProgress": 0,
+          "sleepers": 0
+        },
+        "unsignaledEvents": 0,
+        "shuttingDown": false,
+        "networkInterface": "DEPRECATED: getDiagnosticString is deprecated in NetworkInterfaceTL"
+      },
+      "networkInterface": {
+        "MongotExecutor": {
+          "scheduled": 0,
+          "executed": 0,
+          "waitTime": {
+            "0-999us": 0,
+            "1-49ms": 0,
+            "50-99ms": 0,
+            "100-149ms": 0,
+            "150-199ms": 0,
+            "200-249ms": 0,
+            "250-299ms": 0,
+            "300-349ms": 0,
+            "350-399ms": 0,
+            "400-449ms": 0,
+            "450-499ms": 0,
+            "500-549ms": 0,
+            "550-599ms": 0,
+            "600-649ms": 0,
+            "650-699ms": 0,
+            "700-749ms": 0,
+            "750-799ms": 0,
+            "800-849ms": 0,
+            "850-899ms": 0,
+            "900-949ms": 0,
+            "950-999ms": 0,
+            "1000ms+": 0
+          },
+          "runTime": {
+            "0-999us": 0,
+            "1-49ms": 0,
+            "50-99ms": 0,
+            "100-149ms": 0,
+            "150-199ms": 0,
+            "200-249ms": 0,
+            "250-299ms": 0,
+            "300-349ms": 0,
+            "350-399ms": 0,
+            "400-449ms": 0,
+            "450-499ms": 0,
+            "500-549ms": 0,
+            "550-599ms": 0,
+            "600-649ms": 0,
+            "650-699ms": 0,
+            "700-749ms": 0,
+            "750-799ms": 0,
+            "800-849ms": 0,
+            "850-899ms": 0,
+            "900-949ms": 0,
+            "950-999ms": 0,
+            "1000ms+": 0
+          }
+        }
+      },
+      "connectionPool": {
+        "totalInUse": 0,
+        "totalAvailable": 0,
+        "totalLeased": 0,
+        "totalCreated": 0,
+        "totalRefreshing": 0,
+        "totalRefreshed": 0,
+        "totalWasNeverUsed": 0,
+        "acquisitionWaitTimes": {
+          "(-inf, 0ms)": {
+            "count": 0
+          },
+          "[0ms, 50ms)": {
+            "count": 0
+          },
+          "[50ms, 100ms)": {
+            "count": 0
+          },
+          "[100ms, 150ms)": {
+            "count": 0
+          },
+          "[150ms, 200ms)": {
+            "count": 0
+          },
+          "[200ms, 250ms)": {
+            "count": 0
+          },
+          "[250ms, 300ms)": {
+            "count": 0
+          },
+          "[300ms, 350ms)": {
+            "count": 0
+          },
+          "[350ms, 400ms)": {
+            "count": 0
+          },
+          "[400ms, 450ms)": {
+            "count": 0
+          },
+          "[450ms, 500ms)": {
+            "count": 0
+          },
+          "[500ms, 550ms)": {
+            "count": 0
+          },
+          "[550ms, 600ms)": {
+            "count": 0
+          },
+          "[600ms, 650ms)": {
+            "count": 0
+          },
+          "[650ms, 700ms)": {
+            "count": 0
+          },
+          "[700ms, 750ms)": {
+            "count": 0
+          },
+          "[750ms, 800ms)": {
+            "count": 0
+          },
+          "[800ms, 850ms)": {
+            "count": 0
+          },
+          "[850ms, 900ms)": {
+            "count": 0
+          },
+          "[900ms, 950ms)": {
+            "count": 0
+          },
+          "[950ms, 1000ms)": {
+            "count": 0
+          },
+          "[1000ms, inf)": {
+            "count": 0
+          },
+          "totalCount": 0
+        },
+        "pools": {},
+        "hosts": {}
+      }
+    },
+    "searchIndex": {
+      "diagnosticInfo": {
+        "pool": {
+          "inProgressCount": 0
+        },
+        "queues": {
+          "networkInProgress": 0,
+          "sleepers": 0
+        },
+        "unsignaledEvents": 0,
+        "shuttingDown": false,
+        "networkInterface": "DEPRECATED: getDiagnosticString is deprecated in NetworkInterfaceTL"
+      },
+      "networkInterface": {
+        "SearchIndexMgmtExecutor": {
+          "scheduled": 0,
+          "executed": 0,
+          "waitTime": {
+            "0-999us": 0,
+            "1-49ms": 0,
+            "50-99ms": 0,
+            "100-149ms": 0,
+            "150-199ms": 0,
+            "200-249ms": 0,
+            "250-299ms": 0,
+            "300-349ms": 0,
+            "350-399ms": 0,
+            "400-449ms": 0,
+            "450-499ms": 0,
+            "500-549ms": 0,
+            "550-599ms": 0,
+            "600-649ms": 0,
+            "650-699ms": 0,
+            "700-749ms": 0,
+            "750-799ms": 0,
+            "800-849ms": 0,
+            "850-899ms": 0,
+            "900-949ms": 0,
+            "950-999ms": 0,
+            "1000ms+": 0
+          },
+          "runTime": {
+            "0-999us": 0,
+            "1-49ms": 0,
+            "50-99ms": 0,
+            "100-149ms": 0,
+            "150-199ms": 0,
+            "200-249ms": 0,
+            "250-299ms": 0,
+            "300-349ms": 0,
+            "350-399ms": 0,
+            "400-449ms": 0,
+            "450-499ms": 0,
+            "500-549ms": 0,
+            "550-599ms": 0,
+            "600-649ms": 0,
+            "650-699ms": 0,
+            "700-749ms": 0,
+            "750-799ms": 0,
+            "800-849ms": 0,
+            "850-899ms": 0,
+            "900-949ms": 0,
+            "950-999ms": 0,
+            "1000ms+": 0
+          }
+        }
+      },
+      "connectionPool": {
+        "totalInUse": 0,
+        "totalAvailable": 0,
+        "totalLeased": 0,
+        "totalCreated": 0,
+        "totalRefreshing": 0,
+        "totalRefreshed": 0,
+        "totalWasNeverUsed": 0,
+        "acquisitionWaitTimes": {
+          "(-inf, 0ms)": {
+            "count": 0
+          },
+          "[0ms, 50ms)": {
+            "count": 0
+          },
+          "[50ms, 100ms)": {
+            "count": 0
+          },
+          "[100ms, 150ms)": {
+            "count": 0
+          },
+          "[150ms, 200ms)": {
+            "count": 0
+          },
+          "[200ms, 250ms)": {
+            "count": 0
+          },
+          "[250ms, 300ms)": {
+            "count": 0
+          },
+          "[300ms, 350ms)": {
+            "count": 0
+          },
+          "[350ms, 400ms)": {
+            "count": 0
+          },
+          "[400ms, 450ms)": {
+            "count": 0
+          },
+          "[450ms, 500ms)": {
+            "count": 0
+          },
+          "[500ms, 550ms)": {
+            "count": 0
+          },
+          "[550ms, 600ms)": {
+            "count": 0
+          },
+          "[600ms, 650ms)": {
+            "count": 0
+          },
+          "[650ms, 700ms)": {
+            "count": 0
+          },
+          "[700ms, 750ms)": {
+            "count": 0
+          },
+          "[750ms, 800ms)": {
+            "count": 0
+          },
+          "[800ms, 850ms)": {
+            "count": 0
+          },
+          "[850ms, 900ms)": {
+            "count": 0
+          },
+          "[900ms, 950ms)": {
+            "count": 0
+          },
+          "[950ms, 1000ms)": {
+            "count": 0
+          },
+          "[1000ms, inf)": {
+            "count": 0
+          },
+          "totalCount": 0
+        },
+        "pools": {},
+        "hosts": {}
+      }
+    }
+  },
+  "security": {
+    "authentication": {
+      "saslSupportedMechsReceived": 0,
+      "mechanisms": {
+        "MONGODB-X509": {
+          "speculativeAuthenticate": {
+            "received": 0,
+            "successful": 0
+          },
+          "clusterAuthenticate": {
+            "received": 0,
+            "successful": 0
+          },
+          "authenticate": {
+            "received": 0,
+            "successful": 0
+          }
+        },
+        "SCRAM-SHA-1": {
+          "speculativeAuthenticate": {
+            "received": 0,
+            "successful": 0
+          },
+          "clusterAuthenticate": {
+            "received": 0,
+            "successful": 0
+          },
+          "authenticate": {
+            "received": 0,
+            "successful": 0
+          }
+        },
+        "SCRAM-SHA-256": {
+          "speculativeAuthenticate": {
+            "received": 0,
+            "successful": 0
+          },
+          "clusterAuthenticate": {
+            "received": 0,
+            "successful": 0
+          },
+          "authenticate": {
+            "received": 0,
+            "successful": 0
+          }
+        }
+      },
+      "totalAuthenticationTimeMicros": 0
+    }
+  },
+  "shardSplits": {
+    "totalCommitted": 0,
+    "totalCommittedDurationMillis": 0,
+    "totalCommittedDurationWithoutCatchupMillis": 0,
+    "totalAborted": 0
+  },
+  "storageEngine": {
+    "name": "wiredTiger",
+    "supportsCommittedReads": true,
+    "oldestRequiredTimestampForCrashRecovery": {
+      "$timestamp": {
+        "t": 1795862056,
+        "i": 1
+      }
+    },
+    "supportsPendingDrops": true,
+    "dropPendingIdents": 0,
+    "supportsSnapshotReadConcern": true,
+    "readOnly": false,
+    "persistent": true,
+    "backupCursorOpen": false
+  },
+  "tcmalloc": {
+    "usingPerCPUCaches": true,
+    "maxPerCPUCacheSizeBytes": 0,
+    "generic": {
+      "bytes_in_use_by_app": 135385704,
+      "current_allocated_bytes": 135385704,
+      "heap_size": 157286400,
+      "peak_memory_usage": 868352,
+      "physical_memory_used": 187582710,
+      "virtual_memory_used": 193480950
+    },
+    "tcmalloc": {
+      "central_cache_free": 890688,
+      "cpu_free": 0,
+      "current_total_thread_cache_bytes": 67536,
+      "desired_usage_limit_bytes": -1,
+      "hard_usage_limit_bytes": -1,
+      "local_bytes": 67536,
+      "max_total_thread_cache_bytes": 33554432,
+      "metadata_bytes": 9550530,
+      "page_algorithm": 1,
+      "pageheap_free_bytes": 20086784,
+      "pageheap_unmapped_bytes": 5898240,
+      "required_bytes": 167495926,
+      "sharded_transfer_cache_free": 0,
+      "thread_cache_count": 1,
+      "thread_cache_free": 67536,
+      "transfer_cache_free": 855080,
+      "release_rate": 0,
+      "memory_used_to_memory_held_pct_at_peak": 20306,
+      "total_bytes_held": 52196654,
+      "estimated_size_class_overhead_bytes": 0
+    },
+    "tcmalloc_derived": {
+      "unmapped_bytes": 5898240,
+      "total_free_bytes": 21900376
+    }
+  },
+  "tenantMigrations": {
+    "currentMigrationsDonating": 0,
+    "currentMigrationsReceiving": 0,
+    "totalMigrationDonationsCommitted": 0,
+    "totalMigrationDonationsAborted": 0
+  },
+  "trafficRecording": {
+    "running": false
+  },
+  "transactions": {
+    "retriedCommandsCount": 0,
+    "retriedStatementsCount": 0,
+    "transactionsCollectionWriteCount": 8,
+    "currentActive": 0,
+    "currentInactive": 0,
+    "currentOpen": 0,
+    "totalAborted": 0,
+    "totalCommitted": 0,
+    "totalStarted": 0,
+    "totalPrepared": 0,
+    "totalPreparedThenCommitted": 0,
+    "totalPreparedThenAborted": 0,
+    "currentPrepared": 0
+  },
+  "transportSecurity": {
+    "1.0": 0,
+    "1.1": 0,
+    "1.2": 0,
+    "1.3": 0,
+    "unknown": 0
+  },
+  "twoPhaseCommitCoordinator": {
+    "totalCreated": 0,
+    "totalStartedTwoPhaseCommit": 0,
+    "totalAbortedTwoPhaseCommit": 0,
+    "totalCommittedTwoPhaseCommit": 0,
+    "currentInSteps": {
+      "writingParticipantList": 0,
+      "waitingForVotes": 0,
+      "writingDecision": 0,
+      "waitingForDecisionAcks": 0,
+      "writingEndOfTransaction": 0,
+      "deletingCoordinatorDoc": 0
+    }
+  },
+  "wiredTiger": {
+    "uri": "statistics:",
+    "autocommit": {
+      "retries for readonly operations": 0,
+      "retries for update operations": 0
+    },
+    "background-compact": {
+      "background compact failed calls": 0,
+      "background compact failed calls due to cache pressure": 0,
+      "background compact interrupted": 0,
+      "background compact moving average of bytes rewritten": 0,
+      "background compact recovered bytes": 0,
+      "background compact running": 0,
+      "background compact skipped file as it is part of the exclude list": 0,
+      "background compact skipped file as not meeting requirements for compaction": 0,
+      "background compact sleeps due to cache pressure": 0,
+      "background compact successful calls": 0,
+      "background compact timeout": 0,
+      "number of files tracked by background compaction": 0
+    },
+    "backup": {
+      "backup cursor open": 0,
+      "backup duplicate cursor open": 0,
+      "backup granularity size": 0,
+      "incremental backup enabled": 0,
+      "opening the backup cursor in progress": 0,
+      "total modified incremental blocks": 0,
+      "total modified incremental blocks with compressed data": 0,
+      "total modified incremental blocks without compressed data": 0
+    },
+    "block-cache": {
+      "cached blocks updated": 0,
+      "cached bytes updated": 0,
+      "evicted blocks": 0,
+      "file size causing bypass": 0,
+      "lookups": 0,
+      "number of blocks not evicted due to overhead": 0,
+      "number of bypasses because no-write-allocate setting was on": 0,
+      "number of bypasses due to overhead on put": 0,
+      "number of bypasses on get": 0,
+      "number of bypasses on put because file is too small": 0,
+      "number of eviction passes": 0,
+      "number of hits": 0,
+      "number of misses": 0,
+      "number of put bypasses on checkpoint I/O": 0,
+      "removed blocks": 0,
+      "time sleeping to remove block (usecs)": 0,
+      "total blocks": 0,
+      "total blocks inserted on read path": 0,
+      "total blocks inserted on write path": 0,
+      "total bytes": 0,
+      "total bytes inserted on read path": 0,
+      "total bytes inserted on write path": 0
+    },
+    "block-manager": {
+      "blocks pre-loaded": 0,
+      "blocks read": 90,
+      "blocks written": 577,
+      "bytes read": 368640,
+      "bytes read via memory map API": 0,
+      "bytes read via system call API": 0,
+      "bytes written": 3891200,
+      "bytes written by compaction": 0,
+      "bytes written for checkpoint": 3891200,
+      "bytes written via memory map API": 0,
+      "bytes written via system call API": 0,
+      "mapped blocks read": 0,
+      "mapped bytes read": 0,
+      "number of times the file was remapped because it changed size via fallocate or truncate": 0,
+      "number of times the region was remapped via write": 0,
+      "time spent(usecs) on the most recent linear walk of extents during first-fit allocation": 0
+    },
+    "cache": {
+      "application thread time evicting (usecs)": 0,
+      "application threads eviction requested with cache fill ratio < 25%": 0,
+      "application threads eviction requested with cache fill ratio >= 25% and < 50%": 0,
+      "application threads eviction requested with cache fill ratio >= 50% and < 75%": 0,
+      "application threads eviction requested with cache fill ratio >= 75%": 0,
+      "application threads page read from disk to cache count": 0,
+      "application threads page read from disk to cache time (usecs)": 0,
+      "application threads page write from cache to disk count": 309,
+      "application threads page write from cache to disk time (usecs)": 8538,
+      "bytes allocated for updates": 327377,
+      "bytes belonging to page images in the cache": 0,
+      "bytes belonging to the history store table in the cache": 502,
+      "bytes currently in the cache": 356678,
+      "bytes dirty in the cache cumulative": 3658370,
+      "bytes not belonging to page images in the cache": 356678,
+      "bytes read into cache": 0,
+      "bytes written from cache": 1996900,
+      "cache tolerance configured": 0,
+      "checkpoint blocked page eviction": 0,
+      "checkpoint of history store file blocked non-history store page eviction": 0,
+      "evict page attempts by eviction server": 0,
+      "evict page attempts by eviction worker threads": 1,
+      "evict page failures by eviction server": 0,
+      "evict page failures by eviction worker threads": 0,
+      "eviction calls to get a page": 50,
+      "eviction calls to get a page found queue empty": 49,
+      "eviction calls to get a page found queue empty after locking": 0,
+      "eviction currently operating in aggressive mode": 0,
+      "eviction empty score": 0,
+      "eviction gave up due to detecting a disk value without a timestamp behind the last update on the chain": 0,
+      "eviction gave up due to detecting a tombstone without a timestamp ahead of the selected on disk update": 0,
+      "eviction gave up due to detecting a tombstone without a timestamp ahead of the selected on disk update after validating the update chain": 0,
+      "eviction gave up due to detecting update chain entries without timestamps after the selected on disk update": 0,
+      "eviction gave up due to needing to remove a record from the history store but checkpoint is running": 0,
+      "eviction gave up due to no progress being made": 0,
+      "eviction passes of a file": 0,
+      "eviction server candidate queue empty when topping up": 0,
+      "eviction server candidate queue not empty when topping up": 0,
+      "eviction server completed walks of all dhandles": 0,
+      "eviction server skips dirty pages during a running checkpoint": 0,
+      "eviction server skips internal pages as it has an active child.": 0,
+      "eviction server skips metadata pages with history": 0,
+      "eviction server skips pages that are written with transactions greater than the last running": 0,
+      "eviction server skips pages that previously failed eviction and likely will again": 0,
+      "eviction server skips pages that we do not want to evict": 0,
+      "eviction server skips tree that we do not want to evict": 0,
+      "eviction server skips trees because there are too many active walks": 0,
+      "eviction server skips trees that are being checkpointed": 0,
+      "eviction server skips trees that are configured to stick in cache": 0,
+      "eviction server skips trees that disable eviction": 0,
+      "eviction server skips trees that were not useful before": 0,
+      "eviction server slept, because we did not make progress with eviction": 264,
+      "eviction server unable to reach eviction goal": 0,
+      "eviction server waiting for a leaf page": 0,
+      "eviction server walks trees within their walk period because they dominate the cache": 0,
+      "eviction server walks trees within their walk period because they dominate the cache but queues no pages": 0,
+      "eviction state": 32,
+      "eviction walk most recent sleeps for checkpoint handle gathering": 0,
+      "eviction walk pages queued that had updates": 0,
+      "eviction walk pages queued that were clean": 0,
+      "eviction walk pages queued that were dirty": 0,
+      "eviction walk pages seen that had updates": 0,
+      "eviction walk pages seen that were clean": 0,
+      "eviction walk pages seen that were dirty": 0,
+      "eviction walk target pages histogram - 0-9": 0,
+      "eviction walk target pages histogram - 10-31": 0,
+      "eviction walk target pages histogram - 128 and higher": 0,
+      "eviction walk target pages histogram - 32-63": 0,
+      "eviction walk target pages histogram - 64-128": 0,
+      "eviction walk target pages reduced due to history store cache pressure": 0,
+      "eviction walk target strategy only clean pages": 0,
+      "eviction walk target strategy only dirty pages": 0,
+      "eviction walk target strategy pages with updates": 0,
+      "eviction walks abandoned": 0,
+      "eviction walks gave up because they restarted their walk twice": 0,
+      "eviction walks gave up because they saw too many pages and found no candidates": 0,
+      "eviction walks gave up because they saw too many pages and found too few candidates": 0,
+      "eviction walks random search fails to locate a page, results in a null position": 0,
+      "eviction walks reached end of tree": 0,
+      "eviction walks restarted": 0,
+      "eviction walks started from root of tree": 0,
+      "eviction walks started from saved location in tree": 0,
+      "eviction worker thread active": 4,
+      "eviction worker thread created": 0,
+      "eviction worker thread removed": 0,
+      "eviction worker thread stable number": 0,
+      "files with active eviction walks": 0,
+      "files with new eviction walks started": 0,
+      "force re-tuning of eviction workers once in a while": 0,
+      "forced eviction - do not retry count to evict pages selected to evict during reconciliation": 0,
+      "forced eviction - history store pages failed to evict while session has history store cursor open": 0,
+      "forced eviction - history store pages selected while session has history store cursor open": 0,
+      "forced eviction - history store pages successfully evicted while session has history store cursor open": 0,
+      "forced eviction - pages evicted that were clean count": 0,
+      "forced eviction - pages evicted that were clean time (usecs)": 0,
+      "forced eviction - pages evicted that were dirty count": 0,
+      "forced eviction - pages evicted that were dirty time (usecs)": 0,
+      "forced eviction - pages selected because of a large number of updates to a single item": 0,
+      "forced eviction - pages selected because of too many deleted items count": 0,
+      "forced eviction - pages selected count": 0,
+      "forced eviction - pages selected unable to be evicted count": 0,
+      "forced eviction - pages selected unable to be evicted time": 0,
+      "hazard pointer blocked page eviction": 0,
+      "hazard pointer check calls": 1,
+      "hazard pointer check entries walked": 0,
+      "hazard pointer maximum array length": 0,
+      "history store table insert calls": 13,
+      "history store table insert calls that returned restart": 0,
+      "history store table max on-disk size": 0,
+      "history store table on-disk size": 32768,
+      "history store table reads": 0,
+      "history store table reads missed": 0,
+      "history store table reads requiring squashed modifies": 0,
+      "history store table resolved updates without timestamps that lose their durable timestamp": 0,
+      "history store table truncation by rollback to stable to remove an unstable update": 0,
+      "history store table truncation by rollback to stable to remove an update": 0,
+      "history store table truncation to remove all the keys of a btree": 0,
+      "history store table truncation to remove an update": 0,
+      "history store table truncation to remove range of updates due to an update without a timestamp on data page": 0,
+      "history store table truncation to remove range of updates due to key being removed from the data page during reconciliation": 0,
+      "history store table truncations that would have happened in non-dryrun mode": 0,
+      "history store table truncations to remove an unstable update that would have happened in non-dryrun mode": 0,
+      "history store table truncations to remove an update that would have happened in non-dryrun mode": 0,
+      "history store table updates without timestamps fixed up by reinserting with the fixed timestamp": 0,
+      "history store table writes requiring squashed modifies": 34,
+      "in-memory page passed criteria to be split": 0,
+      "in-memory page splits": 0,
+      "internal page split blocked its eviction": 0,
+      "internal pages evicted": 0,
+      "internal pages queued for eviction": 0,
+      "internal pages seen by eviction walk": 0,
+      "internal pages seen by eviction walk that are already queued": 0,
+      "internal pages split during eviction": 0,
+      "leaf pages split during eviction": 0,
+      "locate a random in-mem ref by examining all entries on the root page": 0,
+      "maximum bytes configured": 490733568,
+      "maximum clean page size seen at eviction per checkpoint": 6145,
+      "maximum dirty page size seen at eviction per checkpoint": 0,
+      "maximum gap between unvisited page and connection evict pass generation seen at eviction": 0,
+      "maximum gap between unvisited page and connection evict pass generation seen at eviction per checkpoint": 0,
+      "maximum gap between visited page and connection evict pass generation seen at eviction": 0,
+      "maximum gap between visited page and connection evict pass generation seen at eviction per checkpoint": 0,
+      "maximum milliseconds spent at a single eviction": 0,
+      "maximum milliseconds spent at a single eviction per checkpoint": 0,
+      "maximum page size seen at eviction": 6145,
+      "maximum updates page size seen at eviction per checkpoint": 6145,
+      "modified page evict attempts by application threads": 0,
+      "modified page evict failures by application threads": 0,
+      "modified pages evicted": 1,
+      "multi-block reconciliation blocked whilst checkpoint is running": 0,
+      "number of times dirty trigger was reached": 0,
+      "number of times eviction trigger was reached": 0,
+      "number of times updates trigger was reached": 0,
+      "obsolete updates removed": 45,
+      "operations timed out waiting for space in cache": 0,
+      "overflow keys on a multiblock row-store page blocked its eviction": 0,
+      "overflow pages read into cache": 0,
+      "page evict attempts by application threads": 0,
+      "page evict failures by application threads": 0,
+      "page split during eviction deepened the tree": 0,
+      "page written requiring history store records": 4,
+      "pages considered for eviction that were brought in by pre-fetch": 0,
+      "pages currently held in the cache": 106,
+      "pages dirtied due to obsolete time window by eviction": 0,
+      "pages evicted in parallel with checkpoint": 0,
+      "pages queued for eviction": 0,
+      "pages queued for eviction post lru sorting": 0,
+      "pages queued for urgent eviction": 1,
+      "pages queued for urgent eviction during walk": 0,
+      "pages queued for urgent eviction from history store due to high dirty content": 0,
+      "pages read into cache": 0,
+      "pages read into cache after truncate": 0,
+      "pages read into cache after truncate in prepare state": 0,
+      "pages read into cache by checkpoint": 0,
+      "pages removed from the ordinary queue to be queued for urgent eviction": 0,
+      "pages requested from the cache": 22303,
+      "pages requested from the cache due to pre-fetch": 0,
+      "pages requested from the history store": 38,
+      "pages seen by eviction walk": 0,
+      "pages seen by eviction walk that are already queued": 0,
+      "pages selected for eviction unable to be evicted": 0,
+      "pages selected for eviction unable to be evicted because of active children on an internal page": 0,
+      "pages selected for eviction unable to be evicted because of failure in reconciliation": 0,
+      "pages selected for eviction unable to be evicted because of race between checkpoint and updates without timestamps": 0,
+      "pages walked for eviction": 0,
+      "pages written from cache": 309,
+      "pages written requiring in-memory restoration": 0,
+      "percentage overhead": 8,
+      "recent modification of a page blocked its eviction": 0,
+      "reverse splits performed": 0,
+      "reverse splits skipped because of VLCS namespace gap restrictions": 0,
+      "the number of saved update lists processed in __wt_hs_insert_updates": 31,
+      "the number of times full update inserted to history store": 13,
+      "the number of times reverse modify inserted to history store": 0,
+      "the number of updates processed in __wt_hs_insert_updates": 76,
+      "total milliseconds spent inside reentrant history store evictions in a reconciliation": 0,
+      "tracked bytes belonging to internal pages in the cache": 24834,
+      "tracked bytes belonging to leaf pages in the cache": 331844,
+      "tracked dirty bytes in the cache": 72444,
+      "tracked dirty internal page bytes in the cache": 0,
+      "tracked dirty leaf page bytes in the cache": 72444,
+      "tracked dirty pages in the cache": 4,
+      "uncommitted truncate blocked page eviction": 0,
+      "unmodified pages evicted": 0
+    },
+    "capacity": {
+      "background fsync file handles considered": 0,
+      "background fsync file handles synced": 0,
+      "background fsync time (msecs)": 0,
+      "bytes read": 368640,
+      "bytes written for checkpoint": 1811649,
+      "bytes written for chunk cache": 0,
+      "bytes written for eviction": 0,
+      "bytes written for log": 205312,
+      "bytes written total": 2016961,
+      "threshold to call fsync": 0,
+      "time waiting due to total capacity (usecs)": 0,
+      "time waiting during checkpoint (usecs)": 0,
+      "time waiting during eviction (usecs)": 0,
+      "time waiting during logging (usecs)": 0,
+      "time waiting during read (usecs)": 0,
+      "time waiting for chunk cache IO bandwidth (usecs)": 0
+    },
+    "checkpoint": {
+      "checkpoint has acquired a snapshot for its transaction": 0,
+      "checkpoints skipped because database was clean": 0,
+      "fsync calls after allocating the transaction ID": 18,
+      "fsync duration after allocating the transaction ID (usecs)": 4361,
+      "generation": 19,
+      "max time (msecs)": 68,
+      "min time (msecs)": 7,
+      "most recent duration for checkpoint dropping all handles (usecs)": 3,
+      "most recent duration for gathering all handles (usecs)": 131,
+      "most recent duration for gathering applied handles (usecs)": 14,
+      "most recent duration for gathering skipped handles (usecs)": 60,
+      "most recent duration for handles metadata checked (usecs)": 7,
+      "most recent duration for locking the handles (usecs)": 11,
+      "most recent handles applied": 4,
+      "most recent handles checkpoint dropped": 3,
+      "most recent handles metadata checked": 57,
+      "most recent handles metadata locked": 57,
+      "most recent handles skipped": 54,
+      "most recent handles walked": 119,
+      "most recent time (msecs)": 12,
+      "number of checkpoints started by api": 18,
+      "number of checkpoints started by compaction": 0,
+      "number of files synced": 181,
+      "number of handles visited after writes complete": 127,
+      "number of history store pages caused to be reconciled": 218,
+      "number of internal pages visited": 134,
+      "number of leaf pages visited": 134,
+      "number of pages caused to be reconciled": 263,
+      "prepare currently running": 0,
+      "prepare max time (msecs)": 0,
+      "prepare min time (msecs)": 0,
+      "prepare most recent time (msecs)": 0,
+      "prepare total time (msecs)": 0,
+      "progress state": 0,
+      "scrub dirty target": 0,
+      "scrub max time (msecs)": 0,
+      "scrub min time (msecs)": 0,
+      "scrub most recent time (msecs)": 0,
+      "scrub total time (msecs)": 0,
+      "stop timing stress active": 0,
+      "time spent on per-tree checkpoint work (usecs)": 624,
+      "total failed number of checkpoints": 0,
+      "total succeed number of checkpoints": 18,
+      "total time (msecs)": 341,
+      "transaction checkpoints due to obsolete pages": 5,
+      "wait cycles while cache dirty level is decreasing": 0
+    },
+    "checkpoint-cleanup": {
+      "most recent duration on all eligible files (usecs)": 644,
+      "most recent handles processed": 18,
+      "most recent in-memory pages visited": 2,
+      "pages added for eviction": 1,
+      "pages dirtied due to obsolete time window": 19,
+      "pages read into cache (reclaim_space)": 0,
+      "pages read into cache due to obsolete time window": 0,
+      "pages removed": 0,
+      "pages skipped during tree walk": 0,
+      "pages visited": 70,
+      "successful calls": 3
+    },
+    "chunk-cache": {
+      "aggregate number of spanned chunks on read": 0,
+      "chunks evicted": 0,
+      "could not allocate due to exceeding bitmap capacity": 0,
+      "could not allocate due to exceeding capacity": 0,
+      "lookups": 0,
+      "number of chunks loaded from flushed tables in chunk cache": 0,
+      "number of metadata entries inserted": 0,
+      "number of metadata entries removed": 0,
+      "number of metadata inserts/deletes dropped by the worker thread": 0,
+      "number of metadata inserts/deletes pushed to the worker thread": 0,
+      "number of metadata inserts/deletes read by the worker thread": 0,
+      "number of misses": 0,
+      "number of times a read from storage failed": 0,
+      "retried accessing a chunk while I/O was in progress": 0,
+      "retries from a chunk cache checksum mismatch": 0,
+      "timed out due to too many retries": 0,
+      "total bytes read from persistent content": 0,
+      "total bytes used by the cache": 0,
+      "total bytes used by the cache for pinned chunks": 0,
+      "total chunks held by the chunk cache": 0,
+      "total number of chunks inserted on startup from persisted metadata.": 0,
+      "total pinned chunks held by the chunk cache": 0
+    },
+    "connection": {
+      "auto adjusting condition resets": 278,
+      "auto adjusting condition wait calls": 5817,
+      "auto adjusting condition wait raced to update timeout and skipped updating": 0,
+      "detected system time went backwards": 0,
+      "files currently open": 62,
+      "hash bucket array size for data handles": 512,
+      "hash bucket array size general": 512,
+      "memory allocations": 266939,
+      "memory frees": 262156,
+      "memory re-allocations": 911,
+      "number of sessions without a sweep for 5+ minutes": 6,
+      "number of sessions without a sweep for 60+ minutes": 0,
+      "pthread mutex condition wait calls": 22742,
+      "pthread mutex shared lock read-lock calls": 76238,
+      "pthread mutex shared lock write-lock calls": 1939,
+      "total fsync I/Os": 481,
+      "total read I/Os": 173,
+      "total write I/Os": 869
+    },
+    "cursor": {
+      "Total number of deleted pages skipped during tree walk": 0,
+      "Total number of entries skipped by cursor next calls": 0,
+      "Total number of entries skipped by cursor prev calls": 0,
+      "Total number of entries skipped to position the history store cursor": 0,
+      "Total number of in-memory deleted pages skipped during tree walk": 0,
+      "Total number of on-disk deleted pages skipped during tree walk": 0,
+      "Total number of times a search near has exited due to prefix config": 0,
+      "Total number of times cursor fails to temporarily release pinned page to encourage eviction of hot or large page": 0,
+      "Total number of times cursor temporarily releases pinned page to encourage eviction of hot or large page": 0,
+      "bulk cursor count": 0,
+      "cached cursor count": 19,
+      "cursor bound calls that return an error": 0,
+      "cursor bounds cleared from reset": 189,
+      "cursor bounds comparisons performed": 43,
+      "cursor bounds next called on an unpositioned cursor": 94,
+      "cursor bounds next early exit": 10,
+      "cursor bounds prev called on an unpositioned cursor": 95,
+      "cursor bounds prev early exit": 0,
+      "cursor bounds search early exit": 0,
+      "cursor bounds search near call repositioned cursor": 0,
+      "cursor bulk loaded cursor insert calls": 0,
+      "cursor cache calls that return an error": 0,
+      "cursor close calls that result in cache": 8426,
+      "cursor close calls that return an error": 0,
+      "cursor compare calls that return an error": 0,
+      "cursor create calls": 3044,
+      "cursor equals calls that return an error": 0,
+      "cursor get key calls that return an error": 0,
+      "cursor get value calls that return an error": 0,
+      "cursor insert calls": 800,
+      "cursor insert calls that return an error": 0,
+      "cursor insert check calls that return an error": 0,
+      "cursor insert key and value bytes": 361527,
+      "cursor largest key calls that return an error": 0,
+      "cursor modify calls": 0,
+      "cursor modify calls that return an error": 0,
+      "cursor modify key and value bytes affected": 0,
+      "cursor modify value bytes modified": 0,
+      "cursor next calls": 386,
+      "cursor next calls that return an error": 0,
+      "cursor next calls that skip due to a globally visible history store tombstone": 0,
+      "cursor next calls that skip greater than 1 and fewer than 100 entries": 0,
+      "cursor next calls that skip greater than or equal to 100 entries": 0,
+      "cursor next random calls that return an error": 0,
+      "cursor operation restarted": 0,
+      "cursor prev calls": 154,
+      "cursor prev calls that return an error": 0,
+      "cursor prev calls that skip due to a globally visible history store tombstone": 0,
+      "cursor prev calls that skip greater than or equal to 100 entries": 0,
+      "cursor prev calls that skip less than 100 entries": 0,
+      "cursor reconfigure calls that return an error": 0,
+      "cursor remove calls": 0,
+      "cursor remove calls that return an error": 0,
+      "cursor remove key bytes removed": 0,
+      "cursor reopen calls that return an error": 0,
+      "cursor reserve calls": 0,
+      "cursor reserve calls that return an error": 0,
+      "cursor reset calls": 30762,
+      "cursor reset calls that return an error": 0,
+      "cursor search calls": 20449,
+      "cursor search calls that return an error": 0,
+      "cursor search history store calls": 0,
+      "cursor search near calls": 95,
+      "cursor search near calls that return an error": 0,
+      "cursor sweep buckets": 13791,
+      "cursor sweep cursors closed": 0,
+      "cursor sweep cursors examined": 514,
+      "cursor sweeps": 1130,
+      "cursor truncate calls": 0,
+      "cursor truncates performed on individual keys": 0,
+      "cursor update calls": 0,
+      "cursor update calls that return an error": 0,
+      "cursor update key and value bytes": 0,
+      "cursor update value size change": 0,
+      "cursors reused from cache": 8407,
+      "open cursor count": 11
+    },
+    "data-handle": {
+      "connection data handle size": 496,
+      "connection data handles currently active": 116,
+      "connection sweep candidate became referenced": 0,
+      "connection sweep dhandles closed": 0,
+      "connection sweep dhandles removed from hash list": 78,
+      "connection sweep time-of-death sets": 278,
+      "connection sweeps": 90,
+      "connection sweeps skipped due to checkpoint gathering handles": 0,
+      "session dhandles swept": 0,
+      "session sweep attempts": 449
+    },
+    "lock": {
+      "checkpoint lock acquisitions": 18,
+      "checkpoint lock application thread wait time (usecs)": 8492,
+      "checkpoint lock internal thread wait time (usecs)": 0,
+      "dhandle lock application thread time waiting (usecs)": 0,
+      "dhandle lock internal thread time waiting (usecs)": 0,
+      "dhandle read lock acquisitions": 3916,
+      "dhandle write lock acquisitions": 274,
+      "metadata lock acquisitions": 18,
+      "metadata lock application thread wait time (usecs)": 0,
+      "metadata lock internal thread wait time (usecs)": 0,
+      "schema lock acquisitions": 78,
+      "schema lock application thread wait time (usecs)": 18193,
+      "schema lock internal thread wait time (usecs)": 0,
+      "table lock application thread time waiting for the table lock (usecs)": 0,
+      "table lock internal thread time waiting for the table lock (usecs)": 0,
+      "table read lock acquisitions": 0,
+      "table write lock acquisitions": 58,
+      "txn global lock application thread time waiting (usecs)": 0,
+      "txn global lock internal thread time waiting (usecs)": 0,
+      "txn global read lock acquisitions": 383,
+      "txn global write lock acquisitions": 406
+    },
+    "log": {
+      "busy returns attempting to switch slots": 1,
+      "force log remove time sleeping (usecs)": 0,
+      "log bytes of payload data": 166307,
+      "log bytes written": 205184,
+      "log files manually zero-filled": 0,
+      "log flush operations": 9024,
+      "log force write operations": 10030,
+      "log force write operations skipped": 9896,
+      "log records compressed": 182,
+      "log records not compressed": 139,
+      "log records too small to compress": 359,
+      "log release advances write LSN": 78,
+      "log scan operations": 0,
+      "log scan records requiring two reads": 0,
+      "log server thread advances write LSN": 133,
+      "log server thread write LSN walk skipped": 2808,
+      "log sync operations": 216,
+      "log sync time duration (usecs)": 234525,
+      "log sync_dir operations": 1,
+      "log sync_dir time duration (usecs)": 1364,
+      "log write operations": 680,
+      "logging bytes consolidated": 204800,
+      "maximum log file size": 104857600,
+      "number of pre-allocated log files to create": 1,
+      "pre-allocated log files not ready and missed": 1,
+      "pre-allocated log files prepared": 1,
+      "pre-allocated log files used": 0,
+      "records processed by log scan": 0,
+      "slot close lost race": 0,
+      "slot close unbuffered waits": 0,
+      "slot closures": 211,
+      "slot join atomic update races": 0,
+      "slot join calls atomic updates raced": 0,
+      "slot join calls did not yield": 680,
+      "slot join calls found active slot closed": 0,
+      "slot join calls slept": 0,
+      "slot join calls yielded": 0,
+      "slot join found active slot closed": 0,
+      "slot joins yield time (usecs)": 0,
+      "slot transitions unable to find free slot": 0,
+      "slot unbuffered writes": 0,
+      "total in-memory size of compressed records": 299842,
+      "total log buffer size": 33554432,
+      "total size of compressed records": 111075,
+      "written slots coalesced": 0,
+      "yields waiting for previous log file close": 0
+    },
+    "perf": {
+      "file system read latency histogram (bucket 1) - 0-10ms": 173,
+      "file system read latency histogram (bucket 2) - 10-49ms": 0,
+      "file system read latency histogram (bucket 3) - 50-99ms": 0,
+      "file system read latency histogram (bucket 4) - 100-249ms": 0,
+      "file system read latency histogram (bucket 5) - 250-499ms": 0,
+      "file system read latency histogram (bucket 6) - 500-999ms": 0,
+      "file system read latency histogram (bucket 7) - 1000ms+": 0,
+      "file system read latency histogram total (msecs)": 0,
+      "file system write latency histogram (bucket 1) - 0-10ms": 869,
+      "file system write latency histogram (bucket 2) - 10-49ms": 0,
+      "file system write latency histogram (bucket 3) - 50-99ms": 0,
+      "file system write latency histogram (bucket 4) - 100-249ms": 0,
+      "file system write latency histogram (bucket 5) - 250-499ms": 0,
+      "file system write latency histogram (bucket 6) - 500-999ms": 0,
+      "file system write latency histogram (bucket 7) - 1000ms+": 0,
+      "file system write latency histogram total (msecs)": 0,
+      "operation read latency histogram (bucket 1) - 0-100us": 20456,
+      "operation read latency histogram (bucket 2) - 100-249us": 1,
+      "operation read latency histogram (bucket 3) - 250-499us": 0,
+      "operation read latency histogram (bucket 4) - 500-999us": 0,
+      "operation read latency histogram (bucket 5) - 1000-9999us": 0,
+      "operation read latency histogram (bucket 6) - 10000us+": 0,
+      "operation read latency histogram total (usecs)": 15334,
+      "operation write latency histogram (bucket 1) - 0-100us": 800,
+      "operation write latency histogram (bucket 2) - 100-249us": 0,
+      "operation write latency histogram (bucket 3) - 250-499us": 0,
+      "operation write latency histogram (bucket 4) - 500-999us": 0,
+      "operation write latency histogram (bucket 5) - 1000-9999us": 0,
+      "operation write latency histogram (bucket 6) - 10000us+": 0,
+      "operation write latency histogram total (usecs)": 2946
+    },
+    "prefetch": {
+      "could not perform pre-fetch on internal page": 0,
+      "could not perform pre-fetch on ref without the pre-fetch flag set": 0,
+      "number of times pre-fetch failed to start": 0,
+      "pre-fetch not repeating for recently pre-fetched ref": 0,
+      "pre-fetch not triggered after single disk read": 0,
+      "pre-fetch not triggered as there is no valid dhandle": 0,
+      "pre-fetch not triggered by page read": 249,
+      "pre-fetch not triggered due to disk read count": 0,
+      "pre-fetch not triggered due to internal session": 0,
+      "pre-fetch not triggered due to special btree handle": 0,
+      "pre-fetch page not on disk when reading": 0,
+      "pre-fetch pages queued": 0,
+      "pre-fetch pages read in background": 0,
+      "pre-fetch skipped reading in a page due to harmless error": 0,
+      "pre-fetch triggered by page read": 0
+    },
+    "reconciliation": {
+      "VLCS pages explicitly reconciled as empty": 0,
+      "approximate byte size of timestamps in pages written": 2144,
+      "approximate byte size of transaction IDs in pages written": 2696,
+      "cursor next/prev calls during HS wrapup search_near": 28,
+      "fast-path pages deleted": 0,
+      "leaf-page overflow keys": 0,
+      "maximum milliseconds spent in a reconciliation call": 0,
+      "maximum milliseconds spent in building a disk image in a reconciliation": 0,
+      "maximum milliseconds spent in moving updates to the history store in a reconciliation": 0,
+      "overflow values written": 0,
+      "page reconciliation calls": 263,
+      "page reconciliation calls for eviction": 0,
+      "page reconciliation calls that resulted in values with prepared transaction metadata": 0,
+      "page reconciliation calls that resulted in values with timestamps": 26,
+      "page reconciliation calls that resulted in values with transaction ids": 44,
+      "pages deleted": 0,
+      "pages written including an aggregated newest start durable timestamp ": 33,
+      "pages written including an aggregated newest stop durable timestamp ": 7,
+      "pages written including an aggregated newest stop timestamp ": 7,
+      "pages written including an aggregated newest stop transaction ID": 7,
+      "pages written including an aggregated newest transaction ID ": 33,
+      "pages written including an aggregated oldest start timestamp ": 28,
+      "pages written including an aggregated prepare": 0,
+      "pages written including at least one prepare state": 0,
+      "pages written including at least one start durable timestamp": 28,
+      "pages written including at least one start timestamp": 28,
+      "pages written including at least one start transaction ID": 62,
+      "pages written including at least one stop durable timestamp": 2,
+      "pages written including at least one stop timestamp": 2,
+      "pages written including at least one stop transaction ID": 2,
+      "records written including a prepare state": 0,
+      "records written including a start durable timestamp": 109,
+      "records written including a start timestamp": 109,
+      "records written including a start transaction ID": 312,
+      "records written including a stop durable timestamp": 25,
+      "records written including a stop timestamp": 25,
+      "records written including a stop transaction ID": 25,
+      "split bytes currently awaiting free": 0,
+      "split objects currently awaiting free": 0
+    },
+    "session": {
+      "attempts to remove a local object and the object is in use": 0,
+      "flush_tier failed calls": 0,
+      "flush_tier operation calls": 0,
+      "flush_tier tables skipped due to no checkpoint": 0,
+      "flush_tier tables switched": 0,
+      "local objects removed": 0,
+      "open session count": 25,
+      "session query timestamp calls": 1,
+      "table alter failed calls": 0,
+      "table alter successful calls": 0,
+      "table alter triggering checkpoint calls": 0,
+      "table alter unchanged and skipped": 0,
+      "table compact conflicted with checkpoint": 0,
+      "table compact dhandle successful calls": 0,
+      "table compact failed calls": 0,
+      "table compact failed calls due to cache pressure": 0,
+      "table compact passes": 0,
+      "table compact pulled into eviction": 0,
+      "table compact running": 0,
+      "table compact skipped as process would not reduce file size": 0,
+      "table compact successful calls": 0,
+      "table compact timeout": 0,
+      "table create failed calls": 0,
+      "table create successful calls": 57,
+      "table create with import failed calls": 0,
+      "table create with import repair calls": 0,
+      "table create with import successful calls": 0,
+      "table drop failed calls": 0,
+      "table drop successful calls": 0,
+      "table rename failed calls": 0,
+      "table rename successful calls": 0,
+      "table salvage failed calls": 0,
+      "table salvage successful calls": 0,
+      "table truncate failed calls": 0,
+      "table truncate successful calls": 0,
+      "table verify failed calls": 0,
+      "table verify successful calls": 0,
+      "tiered operations dequeued and processed": 0,
+      "tiered operations removed without processing": 0,
+      "tiered operations scheduled": 0,
+      "tiered storage local retention time (secs)": 0
+    },
+    "thread-state": {
+      "active filesystem fsync calls": 0,
+      "active filesystem read calls": 0,
+      "active filesystem write calls": 0
+    },
+    "thread-yield": {
+      "application thread operations waiting for cache": 0,
+      "application thread snapshot refreshed for eviction": 0,
+      "application thread time waiting for cache (usecs)": 0,
+      "connection close blocked waiting for transaction state stabilization": 0,
+      "connection close yielded for lsm manager shutdown": 0,
+      "data handle lock yielded": 0,
+      "get reference for page index and slot time sleeping (usecs)": 0,
+      "page access yielded due to prepare state change": 0,
+      "page acquire busy blocked": 0,
+      "page acquire eviction blocked": 0,
+      "page acquire locked blocked": 0,
+      "page acquire read blocked": 0,
+      "page acquire time sleeping (usecs)": 0,
+      "page delete rollback time sleeping for state change (usecs)": 0,
+      "page reconciliation yielded due to child modification": 0,
+      "page split and restart read": 0,
+      "pages skipped during read due to deleted state": 0
+    },
+    "transaction": {
+      "Number of prepared updates": 0,
+      "Number of prepared updates committed": 0,
+      "Number of prepared updates repeated on the same key": 0,
+      "Number of prepared updates rolled back": 0,
+      "a reader raced with a prepared transaction commit and skipped an update or updates": 0,
+      "number of times overflow removed value is read": 0,
+      "oldest pinned transaction ID rolled back for eviction": 0,
+      "oldest transaction ID rolled back for eviction": 0,
+      "prepared transactions": 0,
+      "prepared transactions committed": 0,
+      "prepared transactions currently active": 0,
+      "prepared transactions rolled back": 0,
+      "query timestamp calls": 10690,
+      "race to read prepared update retry": 0,
+      "rollback to stable calls": 0,
+      "rollback to stable history store keys that would have been swept in non-dryrun mode": 0,
+      "rollback to stable history store records with stop timestamps older than newer records": 0,
+      "rollback to stable inconsistent checkpoint": 0,
+      "rollback to stable keys removed": 0,
+      "rollback to stable keys restored": 0,
+      "rollback to stable keys that would have been removed in non-dryrun mode": 0,
+      "rollback to stable keys that would have been restored in non-dryrun mode": 0,
+      "rollback to stable pages visited": 0,
+      "rollback to stable restored tombstones from history store": 0,
+      "rollback to stable restored updates from history store": 0,
+      "rollback to stable skipping delete rle": 0,
+      "rollback to stable skipping stable rle": 0,
+      "rollback to stable sweeping history store keys": 0,
+      "rollback to stable tombstones from history store that would have been restored in non-dryrun mode": 0,
+      "rollback to stable tree walk skipping pages": 0,
+      "rollback to stable updates aborted": 0,
+      "rollback to stable updates from history store that would have been restored in non-dryrun mode": 0,
+      "rollback to stable updates removed from history store": 0,
+      "rollback to stable updates that would have been aborted in non-dryrun mode": 0,
+      "rollback to stable updates that would have been removed from history store in non-dryrun mode": 0,
+      "sessions scanned in each walk of concurrent sessions": 296748,
+      "set timestamp calls": 153,
+      "set timestamp durable calls": 0,
+      "set timestamp durable updates": 0,
+      "set timestamp force calls": 0,
+      "set timestamp global oldest timestamp set to be more recent than the global stable timestamp": 0,
+      "set timestamp oldest calls": 57,
+      "set timestamp oldest updates": 57,
+      "set timestamp stable calls": 96,
+      "set timestamp stable updates": 95,
+      "transaction begins": 6034,
+      "transaction checkpoint history store file duration (usecs)": 96,
+      "transaction range of IDs currently pinned": 0,
+      "transaction range of IDs currently pinned by a checkpoint": 0,
+      "transaction range of timestamps currently pinned": 1288490188800,
+      "transaction range of timestamps pinned by a checkpoint": 7713168884546666000,
+      "transaction range of timestamps pinned by the oldest active read timestamp": 0,
+      "transaction range of timestamps pinned by the oldest timestamp": 1288490188800,
+      "transaction read timestamp of the oldest active reader": 0,
+      "transaction rollback to stable currently running": 0,
+      "transaction walk of concurrent sessions": 11025,
+      "transactions committed": 254,
+      "transactions rolled back": 5780,
+      "update conflicts": 0
+    },
+    "snapshot-window-settings": {
+      "total number of SnapshotTooOld errors": 0,
+      "minimum target snapshot window size in seconds": 300,
+      "current available snapshot window size in seconds": 300,
+      "latest majority snapshot timestamp available": "Nov 28 10:34:36:1",
+      "oldest majority snapshot timestamp available": "Nov 28 10:29:36:1",
+      "pinned timestamp requests": 0,
+      "min pinned timestamp": {
+        "$timestamp": {
+          "t": 4294967295,
+          "i": 4294967295
+        }
+      }
+    },
+    "oplog": {
+      "visibility timestamp": {
+        "$timestamp": {
+          "t": 1795862076,
+          "i": 1
+        }
+      }
+    },
+    "historyStorageStats": {
+      "uri": "statistics:file:WiredTigerHS.wt",
+      "LSM": {
+        "bloom filter false positives": 0,
+        "bloom filter hits": 0,
+        "bloom filter misses": 0,
+        "bloom filter pages evicted from cache": 0,
+        "bloom filter pages read into cache": 0,
+        "bloom filters in the LSM tree": 0,
+        "chunks in the LSM tree": 0,
+        "highest merge generation in the LSM tree": 0,
+        "queries that could have benefited from a Bloom filter that did not exist": 0,
+        "sleep for LSM checkpoint throttle": 0,
+        "sleep for LSM merge throttle": 0,
+        "total size of bloom filters": 0
+      },
+      "autocommit": {
+        "retries for readonly operations": 0,
+        "retries for update operations": 0
+      },
+      "backup": {
+        "total modified incremental blocks with compressed data": 0,
+        "total modified incremental blocks without compressed data": 0
+      },
+      "block-manager": {
+        "allocations requiring file extension": 12,
+        "blocks allocated": 23,
+        "blocks freed": 1,
+        "checkpoint size": 4096,
+        "file allocation unit size": 4096,
+        "file bytes available for reuse": 12288,
+        "file magic number": 120897,
+        "file major version number": 1,
+        "file size in bytes": 32768,
+        "minor version number": 0
+      },
+      "btree": {
+        "btree checkpoint generation": 19,
+        "btree clean tree checkpoint expiration time": 0,
+        "btree compact pages reviewed": 0,
+        "btree compact pages rewritten": 0,
+        "btree compact pages skipped": 0,
+        "btree expected number of compact bytes rewritten": 0,
+        "btree expected number of compact pages rewritten": 0,
+        "btree number of pages reconciled during checkpoint": 9,
+        "btree skipped by compaction as process would not reduce size": 0,
+        "column-store fixed-size leaf pages": 0,
+        "column-store fixed-size time windows": 0,
+        "column-store internal pages": 0,
+        "column-store variable-size RLE encoded values": 0,
+        "column-store variable-size deleted values": 0,
+        "column-store variable-size leaf pages": 0,
+        "fixed-record size": 0,
+        "maximum internal page size": 16384,
+        "maximum leaf page key size": 2867,
+        "maximum leaf page size": 32768,
+        "maximum leaf page value size": 67108864,
+        "maximum tree depth": 3,
+        "number of key/value pairs": 0,
+        "overflow pages": 0,
+        "row-store empty values": 0,
+        "row-store internal pages": 0,
+        "row-store leaf pages": 0
+      },
+      "cache": {
+        "application threads eviction requested with cache fill ratio < 25%": 0,
+        "application threads eviction requested with cache fill ratio >= 25% and < 50%": 0,
+        "application threads eviction requested with cache fill ratio >= 50% and < 75%": 0,
+        "application threads eviction requested with cache fill ratio >= 75%": 0,
+        "bytes currently in the cache": 502,
+        "bytes dirty in the cache cumulative": 11047,
+        "bytes read into cache": 0,
+        "bytes written from cache": 7838,
+        "checkpoint blocked page eviction": 0,
+        "checkpoint of history store file blocked non-history store page eviction": 0,
+        "data source pages selected for eviction unable to be evicted": 0,
+        "eviction gave up due to detecting a disk value without a timestamp behind the last update on the chain": 0,
+        "eviction gave up due to detecting a tombstone without a timestamp ahead of the selected on disk update": 0,
+        "eviction gave up due to detecting a tombstone without a timestamp ahead of the selected on disk update after validating the update chain": 0,
+        "eviction gave up due to detecting update chain entries without timestamps after the selected on disk update": 0,
+        "eviction gave up due to needing to remove a record from the history store but checkpoint is running": 0,
+        "eviction gave up due to no progress being made": 0,
+        "eviction walk pages queued that had updates": 0,
+        "eviction walk pages queued that were clean": 0,
+        "eviction walk pages queued that were dirty": 0,
+        "eviction walk pages seen that had updates": 0,
+        "eviction walk pages seen that were clean": 0,
+        "eviction walk pages seen that were dirty": 0,
+        "eviction walk passes of a file": 0,
+        "eviction walk target pages histogram - 0-9": 0,
+        "eviction walk target pages histogram - 10-31": 0,
+        "eviction walk target pages histogram - 128 and higher": 0,
+        "eviction walk target pages histogram - 32-63": 0,
+        "eviction walk target pages histogram - 64-128": 0,
+        "eviction walk target pages reduced due to history store cache pressure": 0,
+        "eviction walks abandoned": 0,
+        "eviction walks gave up because they restarted their walk twice": 0,
+        "eviction walks gave up because they saw too many pages and found no candidates": 0,
+        "eviction walks gave up because they saw too many pages and found too few candidates": 0,
+        "eviction walks random search fails to locate a page, results in a null position": 0,
+        "eviction walks reached end of tree": 0,
+        "eviction walks restarted": 0,
+        "eviction walks started from root of tree": 0,
+        "eviction walks started from saved location in tree": 0,
+        "hazard pointer blocked page eviction": 0,
+        "history store table insert calls": 0,
+        "history store table insert calls that returned restart": 0,
+        "history store table reads": 0,
+        "history store table reads missed": 0,
+        "history store table reads requiring squashed modifies": 0,
+        "history store table resolved updates without timestamps that lose their durable timestamp": 0,
+        "history store table truncation by rollback to stable to remove an unstable update": 0,
+        "history store table truncation by rollback to stable to remove an update": 0,
+        "history store table truncation to remove all the keys of a btree": 0,
+        "history store table truncation to remove an update": 0,
+        "history store table truncation to remove range of updates due to an update without a timestamp on data page": 0,
+        "history store table truncation to remove range of updates due to key being removed from the data page during reconciliation": 0,
+        "history store table truncations that would have happened in non-dryrun mode": 0,
+        "history store table truncations to remove an unstable update that would have happened in non-dryrun mode": 0,
+        "history store table truncations to remove an update that would have happened in non-dryrun mode": 0,
+        "history store table updates without timestamps fixed up by reinserting with the fixed timestamp": 0,
+        "history store table writes requiring squashed modifies": 0,
+        "in-memory page passed criteria to be split": 0,
+        "in-memory page splits": 0,
+        "internal page split blocked its eviction": 0,
+        "internal pages evicted": 0,
+        "internal pages split during eviction": 0,
+        "leaf pages split during eviction": 0,
+        "locate a random in-mem ref by examining all entries on the root page": 0,
+        "modified pages evicted": 1,
+        "multi-block reconciliation blocked whilst checkpoint is running": 0,
+        "number of times dirty trigger was reached": 0,
+        "number of times eviction trigger was reached": 0,
+        "number of times updates trigger was reached": 0,
+        "obsolete updates removed": 0,
+        "overflow keys on a multiblock row-store page blocked its eviction": 0,
+        "overflow pages read into cache": 0,
+        "page split during eviction deepened the tree": 0,
+        "page written requiring history store records": 0,
+        "pages dirtied due to obsolete time window by eviction": 0,
+        "pages read into cache": 0,
+        "pages read into cache after truncate": 0,
+        "pages read into cache after truncate in prepare state": 0,
+        "pages read into cache by checkpoint": 0,
+        "pages requested from the cache": 38,
+        "pages requested from the cache due to pre-fetch": 0,
+        "pages requested from the history store": 38,
+        "pages seen by eviction walk": 0,
+        "pages written from cache": 9,
+        "pages written requiring in-memory restoration": 0,
+        "recent modification of a page blocked its eviction": 0,
+        "reverse splits performed": 0,
+        "reverse splits skipped because of VLCS namespace gap restrictions": 0,
+        "the number of saved update lists processed in __wt_hs_insert_updates": 0,
+        "the number of times full update inserted to history store": 0,
+        "the number of times reverse modify inserted to history store": 0,
+        "the number of updates processed in __wt_hs_insert_updates": 0,
+        "tracked dirty bytes in the cache": 0,
+        "tracked dirty internal page bytes in the cache": 0,
+        "tracked dirty leaf page bytes in the cache": 0,
+        "uncommitted truncate blocked page eviction": 0,
+        "unmodified pages evicted": 0
+      },
+      "cache_walk": {
+        "Average difference between current eviction generation when the page was last considered": 0,
+        "Average on-disk page image size seen": 0,
+        "Average time in cache for pages that have been visited by the eviction server": 0,
+        "Average time in cache for pages that have not been visited by the eviction server": 0,
+        "Clean pages currently in cache": 0,
+        "Current eviction generation": 0,
+        "Dirty pages currently in cache": 0,
+        "Entries in the root page": 0,
+        "Internal pages currently in cache": 0,
+        "Leaf pages currently in cache": 0,
+        "Maximum difference between current eviction generation when the page was last considered": 0,
+        "Maximum page size seen": 0,
+        "Minimum on-disk page image size seen": 0,
+        "Number of pages never visited by eviction server": 0,
+        "On-disk page image sizes smaller than a single allocation unit": 0,
+        "Pages created in memory and never written": 0,
+        "Pages currently queued for eviction": 0,
+        "Pages that could not be queued for eviction": 0,
+        "Refs skipped during cache traversal": 0,
+        "Size of the root page": 0,
+        "Total number of pages currently in cache": 0
+      },
+      "checkpoint": {
+        "checkpoint has acquired a snapshot for its transaction": 0,
+        "transaction checkpoints due to obsolete pages": 5
+      },
+      "checkpoint-cleanup": {
+        "pages added for eviction": 1,
+        "pages dirtied due to obsolete time window": 0,
+        "pages read into cache (reclaim_space)": 0,
+        "pages read into cache due to obsolete time window": 0,
+        "pages removed": 0,
+        "pages skipped during tree walk": 0,
+        "pages visited": 3
+      },
+      "compression": {
+        "compressed page maximum internal page size prior to compression": 131072,
+        "compressed page maximum leaf page size prior to compression ": 131072,
+        "page written to disk failed to compress": 0,
+        "page written to disk was too small to compress": 9,
+        "pages read from disk": 0,
+        "pages read from disk with compression ratio greater than 64": 0,
+        "pages read from disk with compression ratio smaller than  2": 0,
+        "pages read from disk with compression ratio smaller than  4": 0,
+        "pages read from disk with compression ratio smaller than  8": 0,
+        "pages read from disk with compression ratio smaller than 16": 0,
+        "pages read from disk with compression ratio smaller than 32": 0,
+        "pages read from disk with compression ratio smaller than 64": 0,
+        "pages written to disk": 0,
+        "pages written to disk with compression ratio greater than 64": 0,
+        "pages written to disk with compression ratio smaller than  2": 0,
+        "pages written to disk with compression ratio smaller than  4": 0,
+        "pages written to disk with compression ratio smaller than  8": 0,
+        "pages written to disk with compression ratio smaller than 16": 0,
+        "pages written to disk with compression ratio smaller than 32": 0,
+        "pages written to disk with compression ratio smaller than 64": 0
+      },
+      "cursor": {
+        "Total number of deleted pages skipped during tree walk": 0,
+        "Total number of entries skipped by cursor next calls": 0,
+        "Total number of entries skipped by cursor prev calls": 0,
+        "Total number of entries skipped to position the history store cursor": 0,
+        "Total number of in-memory deleted pages skipped during tree walk": 0,
+        "Total number of on-disk deleted pages skipped during tree walk": 0,
+        "Total number of times a search near has exited due to prefix config": 0,
+        "Total number of times cursor fails to temporarily release pinned page to encourage eviction of hot or large page": 0,
+        "Total number of times cursor temporarily releases pinned page to encourage eviction of hot or large page": 0,
+        "bulk loaded cursor insert calls": 0,
+        "cache cursors reuse count": 8146,
+        "close calls that result in cache": 8150,
+        "create calls": 7,
+        "cursor bound calls that return an error": 0,
+        "cursor bounds cleared from reset": 0,
+        "cursor bounds comparisons performed": 0,
+        "cursor bounds next called on an unpositioned cursor": 0,
+        "cursor bounds next early exit": 0,
+        "cursor bounds prev called on an unpositioned cursor": 0,
+        "cursor bounds prev early exit": 0,
+        "cursor bounds search early exit": 0,
+        "cursor bounds search near call repositioned cursor": 0,
+        "cursor cache calls that return an error": 0,
+        "cursor close calls that return an error": 0,
+        "cursor compare calls that return an error": 0,
+        "cursor equals calls that return an error": 0,
+        "cursor get key calls that return an error": 0,
+        "cursor get value calls that return an error": 0,
+        "cursor insert calls that return an error": 0,
+        "cursor insert check calls that return an error": 0,
+        "cursor largest key calls that return an error": 0,
+        "cursor modify calls that return an error": 0,
+        "cursor next calls that return an error": 0,
+        "cursor next calls that skip due to a globally visible history store tombstone": 0,
+        "cursor next calls that skip greater than 1 and fewer than 100 entries": 0,
+        "cursor next calls that skip greater than or equal to 100 entries": 0,
+        "cursor next random calls that return an error": 0,
+        "cursor prev calls that return an error": 0,
+        "cursor prev calls that skip due to a globally visible history store tombstone": 0,
+        "cursor prev calls that skip greater than or equal to 100 entries": 0,
+        "cursor prev calls that skip less than 100 entries": 0,
+        "cursor reconfigure calls that return an error": 0,
+        "cursor remove calls that return an error": 0,
+        "cursor reopen calls that return an error": 0,
+        "cursor reserve calls that return an error": 0,
+        "cursor reset calls that return an error": 0,
+        "cursor search calls that return an error": 0,
+        "cursor search near calls that return an error": 0,
+        "cursor update calls that return an error": 0,
+        "insert calls": 0,
+        "insert key and value bytes": 0,
+        "modify": 0,
+        "modify key and value bytes affected": 0,
+        "modify value bytes modified": 0,
+        "next calls": 8,
+        "open cursor count": 0,
+        "operation restarted": 0,
+        "prev calls": 20,
+        "remove calls": 0,
+        "remove key bytes removed": 0,
+        "reserve calls": 0,
+        "reset calls": 8183,
+        "search calls": 0,
+        "search history store calls": 0,
+        "search near calls": 20,
+        "truncate calls": 0,
+        "update calls": 0,
+        "update key and value bytes": 0,
+        "update value size change": 0
+      },
+      "reconciliation": {
+        "VLCS pages explicitly reconciled as empty": 0,
+        "approximate byte size of timestamps in pages written": 800,
+        "approximate byte size of transaction IDs in pages written": 400,
+        "cursor next/prev calls during HS wrapup search_near": 0,
+        "dictionary matches": 0,
+        "fast-path pages deleted": 0,
+        "internal page key bytes discarded using suffix compression": 0,
+        "internal page multi-block writes": 0,
+        "leaf page key bytes discarded using prefix compression": 0,
+        "leaf page multi-block writes": 0,
+        "leaf-page overflow keys": 0,
+        "maximum blocks required for a page": 1,
+        "overflow values written": 0,
+        "page reconciliation calls": 9,
+        "page reconciliation calls for eviction": 0,
+        "pages deleted": 0,
+        "pages written including an aggregated newest start durable timestamp ": 0,
+        "pages written including an aggregated newest stop durable timestamp ": 0,
+        "pages written including an aggregated newest stop timestamp ": 0,
+        "pages written including an aggregated newest stop transaction ID": 0,
+        "pages written including an aggregated newest transaction ID ": 0,
+        "pages written including an aggregated oldest start timestamp ": 0,
+        "pages written including an aggregated prepare": 0,
+        "pages written including at least one prepare": 0,
+        "pages written including at least one start durable timestamp": 2,
+        "pages written including at least one start timestamp": 2,
+        "pages written including at least one start transaction ID": 2,
+        "pages written including at least one stop durable timestamp": 2,
+        "pages written including at least one stop timestamp": 2,
+        "pages written including at least one stop transaction ID": 2,
+        "records written including a prepare": 0,
+        "records written including a start durable timestamp": 25,
+        "records written including a start timestamp": 25,
+        "records written including a start transaction ID": 25,
+        "records written including a stop durable timestamp": 25,
+        "records written including a stop timestamp": 25,
+        "records written including a stop transaction ID": 25
+      },
+      "session": {
+        "object compaction": 0
+      },
+      "transaction": {
+        "a reader raced with a prepared transaction commit and skipped an update or updates": 0,
+        "number of times overflow removed value is read": 0,
+        "race to read prepared update retry": 0,
+        "rollback to stable history store keys that would have been swept in non-dryrun mode": 0,
+        "rollback to stable history store records with stop timestamps older than newer records": 0,
+        "rollback to stable inconsistent checkpoint": 0,
+        "rollback to stable keys removed": 0,
+        "rollback to stable keys restored": 0,
+        "rollback to stable keys that would have been removed in non-dryrun mode": 0,
+        "rollback to stable keys that would have been restored in non-dryrun mode": 0,
+        "rollback to stable restored tombstones from history store": 0,
+        "rollback to stable restored updates from history store": 0,
+        "rollback to stable skipping delete rle": 0,
+        "rollback to stable skipping stable rle": 0,
+        "rollback to stable sweeping history store keys": 0,
+        "rollback to stable tombstones from history store that would have been restored in non-dryrun mode": 0,
+        "rollback to stable updates from history store that would have been restored in non-dryrun mode": 0,
+        "rollback to stable updates removed from history store": 0,
+        "rollback to stable updates that would have been removed from history store in non-dryrun mode": 0,
+        "update conflicts": 0
+      }
+    }
+  },
+  "mem": {
+    "bits": 64,
+    "resident": 247,
+    "virtual": 2913,
+    "supported": true,
+    "secureAllocByteCount": 0,
+    "secureAllocBytesInPages": 0
+  },
+  "metrics": {
+    "apiVersions": {
+      "MongoDB Compass": [
+        "default"
+      ],
+      "mongosh 2.14.3": [
+        "default"
+      ]
+    },
+    "numCommandsTargetingSystemBuckets": 0,
+    "abortExpiredTransactions": {
+      "passes": 31,
+      "successfulKills": 0,
+      "timedOutKills": 0
+    },
+    "aggStageCounters": {
+      "$_addReshardingResumeId": 0,
+      "$_analyzeShardKeyReadWriteDistribution": 0,
+      "$_internalAllCollectionStats": 0,
+      "$_internalApplyOplogUpdate": 0,
+      "$_internalBoundedSort": 0,
+      "$_internalChangeStreamAddPostImage": 0,
+      "$_internalChangeStreamAddPreImage": 0,
+      "$_internalChangeStreamCheckInvalidate": 0,
+      "$_internalChangeStreamCheckResumability": 0,
+      "$_internalChangeStreamCheckTopologyChange": 0,
+      "$_internalChangeStreamHandleTopologyChange": 0,
+      "$_internalChangeStreamOplogMatch": 0,
+      "$_internalChangeStreamTransform": 0,
+      "$_internalChangeStreamUnwindTransaction": 0,
+      "$_internalComputeGeoNearDistance": 0,
+      "$_internalConvertBucketIndexStats": 0,
+      "$_internalDensify": 0,
+      "$_internalFindAndModifyImageLookup": 0,
+      "$_internalInhibitOptimization": 0,
+      "$_internalListCollections": 0,
+      "$_internalProjection": 0,
+      "$_internalReplaceRoot": 0,
+      "$_internalReshardingIterateTransaction": 0,
+      "$_internalReshardingOwnershipMatch": 0,
+      "$_internalSearchIdLookup": 0,
+      "$_internalSearchMongotRemote": 0,
+      "$_internalSetWindowFields": 0,
+      "$_internalShardServerInfo": 0,
+      "$_internalShredDocuments": 0,
+      "$_internalSplitPipeline": 0,
+      "$_internalStreamingGroup": 0,
+      "$_internalUnpackBucket": 0,
+      "$_unpackBucket": 0,
+      "$addFields": 7,
+      "$bucket": 0,
+      "$bucketAuto": 0,
+      "$changeStream": 0,
+      "$changeStreamSplitLargeEvent": 0,
+      "$collStats": 2713,
+      "$count": 0,
+      "$currentOp": 1,
+      "$densify": 0,
+      "$documents": 0,
+      "$facet": 0,
+      "$fill": 0,
+      "$geoNear": 0,
+      "$graphLookup": 0,
+      "$group": 10,
+      "$indexStats": 0,
+      "$limit": 0,
+      "$listCachedAndActiveUsers": 0,
+      "$listCatalog": 0,
+      "$listClusterCatalog": 0,
+      "$listLocalSessions": 0,
+      "$listSampledQueries": 0,
+      "$listSearchIndexes": 0,
+      "$listSessions": 0,
+      "$lookup": 0,
+      "$match": 3,
+      "$merge": 0,
+      "$mergeCursors": 0,
+      "$operationMetrics": 0,
+      "$out": 0,
+      "$planCacheStats": 0,
+      "$project": 0,
+      "$querySettings": 0,
+      "$queryStats": 0,
+      "$queue": 0,
+      "$rankFusion": 0,
+      "$redact": 0,
+      "$replaceRoot": 0,
+      "$replaceWith": 0,
+      "$sample": 0,
+      "$search": 0,
+      "$searchBeta": 0,
+      "$searchMeta": 0,
+      "$set": 11,
+      "$setMetadata": 0,
+      "$setVariableFromSubPipeline": 0,
+      "$setWindowFields": 0,
+      "$shardedDataDistribution": 0,
+      "$skip": 0,
+      "$sort": 0,
+      "$sortByCount": 0,
+      "$unionWith": 0,
+      "$unset": 0,
+      "$unwind": 0,
+      "$vectorSearch": 0
+    },
+    "changeStreams": {
+      "largeEventsFailed": 0,
+      "largeEventsSplit": 0,
+      "showExpandedEvents": 0
+    },
+    "commands": {
+      "<UNKNOWN>": 4,
+      "_addShard": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrAbortReshardCollection": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrAddShard": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrAddShardToZone": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrBalancerCollectionStatus": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrBalancerStart": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrBalancerStatus": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrBalancerStop": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrCheckClusterMetadataConsistency": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrCheckMetadataConsistency": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrCleanupReshardCollection": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrClearJumboFlag": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrCollMod": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrCommitChunkMigration": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrCommitChunkSplit": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrCommitChunksMerge": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrCommitIndex": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrCommitMergeAllChunksOnShard": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrCommitMovePrimary": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrCommitRefineCollectionShardKey": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrCommitReshardCollection": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrConfigureCollectionBalancing": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrCreateDatabase": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrDropIndexCatalogEntry": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrEnsureChunkVersionIsGreaterThan": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrGetHistoricalPlacement": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrMoveRange": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrRefineCollectionShardKey": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrRemoveChunks": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrRemoveShard": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrRemoveShardFromZone": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrRemoveTags": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrRepairShardedCollectionChunksHistory": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrResetPlacementHistory": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrReshardCollection": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrRunRestore": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrSetAllowMigrations": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrSetClusterParameter": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrSetUserWriteBlockMode": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrTransitionFromDedicatedConfigServer": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrTransitionToDedicatedConfigServer": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_configsvrUpdateZoneKeyRange": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_flushDatabaseCacheUpdates": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_flushDatabaseCacheUpdatesWithWriteConcern": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_flushReshardingStateChange": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_flushRoutingTableCacheUpdates": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_flushRoutingTableCacheUpdatesWithWriteConcern": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_getNextSessionMods": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_getUserCacheGeneration": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_isSelf": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_killOperations": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_mergeAuthzCollections": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_migrateClone": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_recvChunkAbort": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_recvChunkCommit": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_recvChunkReleaseCritSec": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_recvChunkStart": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_recvChunkStatus": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_refreshQueryAnalyzerConfiguration": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 87
+      },
+      "_shardsvrAbortReshardCollection": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrBeginMigrationBlockingOperation": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrChangePrimary": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrCheckMetadataConsistency": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrCheckMetadataConsistencyParticipant": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrCleanupReshardCollection": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrCloneCatalogData": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrCollMod": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrCollModParticipant": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrCommitIndexParticipant": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrCommitReshardCollection": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrConvertToCapped": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrConvertToCappedParticipant": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrCoordinateMultiUpdate": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrCreateCollection": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrCreateCollectionParticipant": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrDropCollection": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrDropCollectionIfUUIDNotMatchingWithWriteConcern": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrDropCollectionParticipant": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrDropDatabase": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrDropDatabaseParticipant": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrDropIndexCatalogEntryParticipant": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrDropIndexes": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrEndMigrationBlockingOperation": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrGetStatsForBalancing": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrJoinDDLCoordinators": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrJoinMigrations": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrMergeAllChunksOnShard": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrMovePrimary": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrMovePrimaryEnterCriticalSection": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrMovePrimaryExitCriticalSection": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrMoveRange": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrNotifyShardingEvent": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrParticipantBlock": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrRecreateRangeDeletionTasks": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrRecreateRangeDeletionTasksParticipant": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrRefineCollectionShardKey": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrRenameCollection": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrRenameCollectionParticipant": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrRenameCollectionParticipantUnblock": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrRenameIndexMetadata": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrReshardCollection": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrReshardingOperationTime": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrSetAllowMigrations": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrSetClusterParameter": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrSetUserWriteBlockMode": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrUntrackUnsplittableCollection": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_shardsvrValidateShardKeyCandidate": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "_transferMods": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "abortShardSplit": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "abortTransaction": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "aggregate": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 11
+      },
+      "analyze": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "analyzeShardKey": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "appendOplogNote": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "applyOps": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "authenticate": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "autoCompact": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "autoSplitVector": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "buildInfo": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 6
+      },
+      "bulkWrite": {
+        "arrayFilters": 0,
+        "failed": 0,
+        "pipeline": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "checkShardingIndex": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "cleanupOrphaned": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "cloneCollectionAsCapped": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "clusterAbortTransaction": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "clusterAggregate": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "clusterBulkWrite": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "clusterCommitTransaction": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "clusterCount": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "clusterDelete": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "clusterFind": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "clusterGetMore": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "clusterInsert": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "clusterUpdate": {
+        "arrayFilters": 0,
+        "failed": 0,
+        "pipeline": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "collMod": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0,
+        "validator": {
+          "failed": 0,
+          "jsonSchema": 0,
+          "total": 0
+        }
+      },
+      "collStats": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "commitShardSplit": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "commitTransaction": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "compact": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "configureQueryAnalyzer": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "connPoolStats": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "connPoolSync": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "connectionStatus": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 1
+      },
+      "convertToCapped": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "coordinateCommitTransaction": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "count": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "create": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0,
+        "validator": {
+          "failed": 0,
+          "jsonSchema": 0,
+          "total": 0
+        }
+      },
+      "createIndexes": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 4
+      },
+      "createRole": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "createSearchIndexes": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "createUser": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "currentOp": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "dataSize": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "dbCheck": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "dbHash": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "dbStats": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 4
+      },
+      "delete": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "distinct": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "donorAbortMigration": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "donorForgetMigration": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "donorStartMigration": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "drop": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "dropAllRolesFromDatabase": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "dropAllUsersFromDatabase": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "dropConnections": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "dropDatabase": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "dropIndexes": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "dropRole": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "dropSearchIndex": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "dropUser": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "endSessions": {
+        "failed": 1,
+        "rejected": 0,
+        "total": 1
+      },
+      "explain": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "features": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "filemd5": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "find": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 31
+      },
+      "findAndModify": {
+        "arrayFilters": 0,
+        "failed": 0,
+        "pipeline": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "flushRouterConfig": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "forgetShardSplit": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "fsync": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "fsyncUnlock": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "getChangeStreamState": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "getClusterParameter": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "getCmdLineOpts": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 1
+      },
+      "getDatabaseVersion": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "getDefaultRWConcern": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 1
+      },
+      "getDiagnosticData": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "getLog": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "getMore": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "getParameter": {
+        "failed": 4,
+        "rejected": 0,
+        "total": 7
+      },
+      "getShardMap": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "getShardVersion": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "grantPrivilegesToRole": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "grantRolesToRole": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "grantRolesToUser": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "hello": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 72
+      },
+      "hostInfo": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 1
+      },
+      "insert": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 2
+      },
+      "internalRenameIfOptionsAndIndexesMatch": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "invalidateUserCache": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "isMaster": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 22
+      },
+      "killAllSessions": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "killAllSessionsByPattern": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "killCursors": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "killOp": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "killSessions": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "listCollections": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 2
+      },
+      "listCommands": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "listDatabases": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 1
+      },
+      "listDatabasesForAllTenants": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "listIndexes": {
+        "failed": 3,
+        "rejected": 0,
+        "total": 7
+      },
+      "listSearchIndexes": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "lockInfo": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "logRotate": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "logout": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "mapReduce": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "mergeChunks": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "ping": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "planCacheClear": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "planCacheClearFilters": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "planCacheListFilters": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "planCacheSetFilter": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "prepareTransaction": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "profile": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "reIndex": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "recipientForgetMigration": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "recipientSyncData": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "recipientVoteImportedFiles": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "refreshSessions": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "removeQuerySettings": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "renameCollection": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "replSetAbortPrimaryCatchUp": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "replSetFreeze": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "replSetGetConfig": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "replSetGetRBID": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "replSetGetStatus": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "replSetHeartbeat": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "replSetInitiate": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 1
+      },
+      "replSetMaintenance": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "replSetReconfig": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "replSetRequestVotes": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "replSetResizeOplog": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "replSetStepDown": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "replSetStepDownWithForce": {
+        "failed": 0,
+        "total": 0
+      },
+      "replSetStepUp": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "replSetSyncFrom": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "replSetUpdatePosition": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "revokePrivilegesFromRole": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "revokeRolesFromRole": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "revokeRolesFromUser": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "rolesInfo": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "rotateCertificates": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "rotateFTDC": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "saslContinue": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "saslStart": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "serverStatus": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 2
+      },
+      "setChangeStreamState": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "setClusterParameter": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "setDefaultRWConcern": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "setFeatureCompatibilityVersion": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "setIndexCommitQuorum": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "setParameter": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "setProfilingFilterGlobally": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "setQuerySettings": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "setUserWriteBlockMode": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "shardingState": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "shutdown": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "splitChunk": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "splitVector": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "startRecordingTraffic": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "startSession": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "stopRecordingTraffic": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "top": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 1
+      },
+      "transitionToShardedCluster": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "update": {
+        "arrayFilters": 0,
+        "failed": 0,
+        "pipeline": 11,
+        "rejected": 0,
+        "total": 10
+      },
+      "updateRole": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "updateSearchIndex": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "updateUser": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "usersInfo": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "validate": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "validateDBMetadata": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "voteAbortIndexBuild": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "voteCommitIndexBuild": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "waitForFailPoint": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      },
+      "whatsmyuri": {
+        "failed": 0,
+        "rejected": 0,
+        "total": 0
+      }
+    },
+    "cursor": {
+      "moreThanOneBatch": 0,
+      "timedOut": 0,
+      "totalOpened": 0,
+      "lifespan": {
+        "greaterThanOrEqual10Minutes": 0,
+        "lessThan10Minutes": 0,
+        "lessThan15Seconds": 0,
+        "lessThan1Minute": 0,
+        "lessThan1Second": 0,
+        "lessThan30Seconds": 0,
+        "lessThan5Seconds": 0
+      },
+      "open": {
+        "multiTarget": 0,
+        "noTimeout": 0,
+        "pinned": 0,
+        "queuedData": 0,
+        "singleTarget": 0,
+        "total": 0
+      }
+    },
+    "diskSpaceMonitor": {
+      "passes": 902,
+      "tookAction": 0
+    },
+    "document": {
+      "deleted": 0,
+      "inserted": 2,
+      "returned": 16,
+      "updated": 1
+    },
+    "dotsAndDollarsFields": {
+      "inserts": 0,
+      "updates": 0
+    },
+    "ftdc": {
+      "totalDiscardedSamples": 0
+    },
+    "getLastError": {
+      "wtime": {
+        "num": 10,
+        "totalMillis": 1
+      },
+      "wtimeouts": 0,
+      "default": {
+        "unsatisfiable": 0,
+        "wtimeouts": 0
+      }
+    },
+    "logging": {
+      "count": 484
+    },
+    "mongos": {
+      "cursor": {
+        "moreThanOneBatch": 0,
+        "totalOpened": 0
+      },
+      "shardRegistry": {
+        "blockedOpsGauge": 0
+      }
+    },
+    "network": {
+      "averageTimeToCompletedAuthMicros": 7449.138882505804,
+      "averageTimeToCompletedHelloMicros": 6063.580561557171,
+      "totalEgressConnectionEstablishmentTimeMillis": 0,
+      "totalIngressTLSConnections": 0,
+      "totalIngressTLSHandshakeTimeMillis": 0,
+      "totalMessageSizeErrorPostAuth": 0,
+      "totalMessageSizeErrorPreAuth": 0,
+      "totalTimeForEgressConnectionAcquiredToWireMicros": 0,
+      "totalTimeToFirstNonAuthCommandMillis": 317
+    },
+    "operation": {
+      "killedDueToClientDisconnect": 0,
+      "killedDueToDefaultMaxTimeMSExpired": 0,
+      "killedDueToMaxTimeMSExpired": 0,
+      "numConnectionNetworkTimeouts": 0,
+      "scanAndOrder": 1,
+      "temporarilyUnavailableErrors": 0,
+      "temporarilyUnavailableErrorsConvertedToWriteConflict": 0,
+      "temporarilyUnavailableErrorsEscaped": 0,
+      "totalTimeWaitingBeforeConnectionTimeoutMillis": 0,
+      "transactionTooLargeForCacheErrors": 0,
+      "transactionTooLargeForCacheErrorsConvertedToWriteConflict": 0,
+      "unsendableCompletedResponses": 0,
+      "writeConflicts": 0
+    },
+    "operatorCounters": {
+      "expressions": {
+        "$_internalFindAllValuesAtPath": 0,
+        "$_internalIndexKey": 0,
+        "$_internalJsEmit": 0,
+        "$_internalKeyStringValue": 0,
+        "$_internalOwningShard": 0,
+        "$_internalSortKey": 0,
+        "$abs": 0,
+        "$acos": 0,
+        "$acosh": 0,
+        "$add": 0,
+        "$allElementsTrue": 0,
+        "$and": 0,
+        "$anyElementTrue": 0,
+        "$arrayElemAt": 0,
+        "$arrayToObject": 0,
+        "$asin": 0,
+        "$asinh": 0,
+        "$atan": 0,
+        "$atan2": 0,
+        "$atanh": 0,
+        "$avg": 0,
+        "$binarySize": 0,
+        "$bitAnd": 0,
+        "$bitNot": 0,
+        "$bitOr": 0,
+        "$bitXor": 0,
+        "$bsonSize": 0,
+        "$ceil": 0,
+        "$cmp": 0,
+        "$concat": 0,
+        "$concatArrays": 0,
+        "$cond": 7,
+        "$const": 0,
+        "$convert": 0,
+        "$cos": 0,
+        "$cosh": 0,
+        "$dateAdd": 0,
+        "$dateDiff": 0,
+        "$dateFromParts": 0,
+        "$dateFromString": 0,
+        "$dateSubtract": 0,
+        "$dateToParts": 0,
+        "$dateToString": 0,
+        "$dateTrunc": 0,
+        "$dayOfMonth": 0,
+        "$dayOfWeek": 0,
+        "$dayOfYear": 0,
+        "$degreesToRadians": 0,
+        "$divide": 7,
+        "$eq": 0,
+        "$exp": 0,
+        "$expr": 0,
+        "$filter": 0,
+        "$first": 0,
+        "$firstN": 0,
+        "$floor": 0,
+        "$function": 0,
+        "$getField": 0,
+        "$gt": 0,
+        "$gte": 0,
+        "$hour": 0,
+        "$ifNull": 0,
+        "$in": 0,
+        "$indexOfArray": 0,
+        "$indexOfBytes": 0,
+        "$indexOfCP": 0,
+        "$isArray": 0,
+        "$isNumber": 0,
+        "$isoDayOfWeek": 0,
+        "$isoWeek": 0,
+        "$isoWeekYear": 0,
+        "$last": 0,
+        "$lastN": 0,
+        "$let": 0,
+        "$literal": 0,
+        "$ln": 0,
+        "$log": 0,
+        "$log10": 0,
+        "$lt": 0,
+        "$lte": 0,
+        "$ltrim": 0,
+        "$map": 0,
+        "$max": 0,
+        "$maxN": 0,
+        "$median": 0,
+        "$mergeObjects": 0,
+        "$meta": 0,
+        "$millisecond": 0,
+        "$min": 0,
+        "$minN": 0,
+        "$minute": 0,
+        "$mod": 0,
+        "$month": 0,
+        "$multiply": 7,
+        "$ne": 7,
+        "$not": 0,
+        "$objectToArray": 0,
+        "$or": 0,
+        "$percentile": 0,
+        "$pow": 0,
+        "$radiansToDegrees": 0,
+        "$rand": 0,
+        "$range": 0,
+        "$reduce": 0,
+        "$regexFind": 0,
+        "$regexFindAll": 0,
+        "$regexMatch": 0,
+        "$replaceAll": 0,
+        "$replaceOne": 0,
+        "$reverseArray": 0,
+        "$round": 0,
+        "$rtrim": 0,
+        "$second": 0,
+        "$setDifference": 0,
+        "$setEquals": 0,
+        "$setField": 0,
+        "$setIntersection": 0,
+        "$setIsSubset": 0,
+        "$setUnion": 0,
+        "$sin": 0,
+        "$sinh": 0,
+        "$size": 0,
+        "$slice": 0,
+        "$sortArray": 0,
+        "$split": 0,
+        "$sqrt": 0,
+        "$stdDevPop": 0,
+        "$stdDevSamp": 0,
+        "$strLenBytes": 0,
+        "$strLenCP": 0,
+        "$strcasecmp": 0,
+        "$substr": 0,
+        "$substrBytes": 0,
+        "$substrCP": 0,
+        "$subtract": 0,
+        "$sum": 0,
+        "$switch": 0,
+        "$tan": 0,
+        "$tanh": 0,
+        "$toBool": 0,
+        "$toDate": 0,
+        "$toDecimal": 0,
+        "$toDouble": 49,
+        "$toHashedIndexKey": 0,
+        "$toInt": 0,
+        "$toLong": 0,
+        "$toLower": 0,
+        "$toObjectId": 0,
+        "$toString": 0,
+        "$toUUID": 0,
+        "$toUpper": 0,
+        "$trim": 0,
+        "$trunc": 0,
+        "$tsIncrement": 0,
+        "$tsSecond": 0,
+        "$type": 14,
+        "$unsetField": 0,
+        "$week": 0,
+        "$year": 0,
+        "$zip": 0
+      },
+      "groupAccumulators": {
+        "$_internalConstructStats": 0,
+        "$_internalJsReduce": 0,
+        "$accumulator": 0,
+        "$addToSet": 0,
+        "$avg": 0,
+        "$bottom": 0,
+        "$bottomN": 0,
+        "$count": 0,
+        "$first": 21,
+        "$firstN": 0,
+        "$last": 0,
+        "$lastN": 0,
+        "$max": 7,
+        "$maxN": 0,
+        "$median": 0,
+        "$mergeObjects": 0,
+        "$min": 0,
+        "$minN": 0,
+        "$percentile": 0,
+        "$push": 0,
+        "$stdDevPop": 0,
+        "$stdDevSamp": 0,
+        "$sum": 45,
+        "$top": 0,
+        "$topN": 0
+      },
+      "match": {
+        "$all": 0,
+        "$alwaysFalse": 0,
+        "$alwaysTrue": 0,
+        "$and": 0,
+        "$bitsAllClear": 0,
+        "$bitsAllSet": 0,
+        "$bitsAnyClear": 0,
+        "$bitsAnySet": 0,
+        "$comment": 0,
+        "$elemMatch": 0,
+        "$eq": 31,
+        "$exists": 0,
+        "$expr": 0,
+        "$geoIntersects": 0,
+        "$geoWithin": 0,
+        "$gt": 22,
+        "$gte": 0,
+        "$in": 0,
+        "$jsonSchema": 0,
+        "$lt": 2,
+        "$lte": 0,
+        "$mod": 0,
+        "$ne": 1,
+        "$near": 0,
+        "$nearSphere": 0,
+        "$nin": 0,
+        "$nor": 0,
+        "$not": 0,
+        "$or": 0,
+        "$regex": 0,
+        "$sampleRate": 0,
+        "$size": 0,
+        "$text": 0,
+        "$type": 0,
+        "$where": 0
+      },
+      "windowAccumulators": {
+        "$addToSet": 0,
+        "$avg": 0,
+        "$bottom": 0,
+        "$bottomN": 0,
+        "$count": 0,
+        "$covariancePop": 0,
+        "$covarianceSamp": 0,
+        "$denseRank": 0,
+        "$derivative": 0,
+        "$documentNumber": 0,
+        "$expMovingAvg": 0,
+        "$first": 0,
+        "$firstN": 0,
+        "$integral": 0,
+        "$last": 0,
+        "$lastN": 0,
+        "$linearFill": 0,
+        "$locf": 0,
+        "$max": 0,
+        "$maxN": 0,
+        "$median": 0,
+        "$min": 0,
+        "$minN": 0,
+        "$percentile": 0,
+        "$push": 0,
+        "$rank": 0,
+        "$shift": 0,
+        "$stdDevPop": 0,
+        "$stdDevSamp": 0,
+        "$sum": 0,
+        "$top": 0,
+        "$topN": 0
+      }
+    },
+    "query": {
+      "allowDiskUseFalse": 0,
+      "deleteManyCount": 0,
+      "deleteOneNonTargetedShardedCount": 0,
+      "deleteOneTargetedShardedCount": 0,
+      "deleteOneUnshardedCount": 0,
+      "deleteOneWithoutShardKeyWithIdCount": 0,
+      "deleteOneWithoutShardKeyWithIdRetryCount": 0,
+      "externalRetryableWriteCount": 8,
+      "findAndModifyNonTargetedShardedCount": 0,
+      "findAndModifyTargetedShardedCount": 0,
+      "findAndModifyUnshardedCount": 0,
+      "internalRetryableWriteCount": 0,
+      "nonRetryableDeleteOneWithoutShardKeyWithIdCount": 0,
+      "nonRetryableUpdateOneWithoutShardKeyWithIdCount": 0,
+      "recordIdDeduplicationSwitchedToRoaring": 0,
+      "retryableInternalTransactionCount": 0,
+      "updateDeleteManyDocumentsMaxCount": 0,
+      "updateDeleteManyDocumentsTotalCount": 0,
+      "updateDeleteManyDurationMaxMs": 0,
+      "updateDeleteManyDurationTotalMs": 0,
+      "updateManyCount": 0,
+      "updateOneNonTargetedShardedCount": 0,
+      "updateOneOpStyleBroadcastWithExactIDCount": 0,
+      "updateOneTargetedShardedCount": 0,
+      "updateOneUnshardedCount": 0,
+      "updateOneWithoutShardKeyWithIdCount": 0,
+      "updateOneWithoutShardKeyWithIdRetryCount": 0,
+      "group": {
+        "spilledBytes": 0,
+        "spilledDataStorageSize": 0,
+        "spilledRecords": 0,
+        "spills": 0
+      },
+      "lookup": {
+        "hashLookup": 0,
+        "hashLookupSpillToDisk": 0,
+        "hashLookupSpillToDiskBytes": 0,
+        "indexedLoopJoin": 0,
+        "nestedLoopJoin": 0
+      },
+      "multiPlanner": {
+        "classicCount": 0,
+        "classicMicros": 0,
+        "classicWorks": 0,
+        "sbeCount": 0,
+        "sbeMicros": 0,
+        "sbeNumReads": 0,
+        "histograms": {
+          "classicMicros": [
+            {
+              "lowerBound": 0,
+              "count": 0
+            },
+            {
+              "lowerBound": 1024,
+              "count": 0
+            },
+            {
+              "lowerBound": 4096,
+              "count": 0
+            },
+            {
+              "lowerBound": 16384,
+              "count": 0
+            },
+            {
+              "lowerBound": 65536,
+              "count": 0
+            },
+            {
+              "lowerBound": 262144,
+              "count": 0
+            },
+            {
+              "lowerBound": 1048576,
+              "count": 0
+            },
+            {
+              "lowerBound": 4194304,
+              "count": 0
+            },
+            {
+              "lowerBound": 16777216,
+              "count": 0
+            },
+            {
+              "lowerBound": 67108864,
+              "count": 0
+            },
+            {
+              "lowerBound": 268435456,
+              "count": 0
+            },
+            {
+              "lowerBound": 1073741824,
+              "count": 0
+            }
+          ],
+          "classicNumPlans": [
+            {
+              "lowerBound": 0,
+              "count": 0
+            },
+            {
+              "lowerBound": 2,
+              "count": 0
+            },
+            {
+              "lowerBound": 4,
+              "count": 0
+            },
+            {
+              "lowerBound": 8,
+              "count": 0
+            },
+            {
+              "lowerBound": 16,
+              "count": 0
+            },
+            {
+              "lowerBound": 32,
+              "count": 0
+            }
+          ],
+          "classicWorks": [
+            {
+              "lowerBound": 0,
+              "count": 0
+            },
+            {
+              "lowerBound": 128,
+              "count": 0
+            },
+            {
+              "lowerBound": 256,
+              "count": 0
+            },
+            {
+              "lowerBound": 512,
+              "count": 0
+            },
+            {
+              "lowerBound": 1024,
+              "count": 0
+            },
+            {
+              "lowerBound": 2048,
+              "count": 0
+            },
+            {
+              "lowerBound": 4096,
+              "count": 0
+            },
+            {
+              "lowerBound": 8192,
+              "count": 0
+            },
+            {
+              "lowerBound": 16384,
+              "count": 0
+            },
+            {
+              "lowerBound": 32768,
+              "count": 0
+            }
+          ],
+          "sbeMicros": [
+            {
+              "lowerBound": 0,
+              "count": 0
+            },
+            {
+              "lowerBound": 1024,
+              "count": 0
+            },
+            {
+              "lowerBound": 4096,
+              "count": 0
+            },
+            {
+              "lowerBound": 16384,
+              "count": 0
+            },
+            {
+              "lowerBound": 65536,
+              "count": 0
+            },
+            {
+              "lowerBound": 262144,
+              "count": 0
+            },
+            {
+              "lowerBound": 1048576,
+              "count": 0
+            },
+            {
+              "lowerBound": 4194304,
+              "count": 0
+            },
+            {
+              "lowerBound": 16777216,
+              "count": 0
+            },
+            {
+              "lowerBound": 67108864,
+              "count": 0
+            },
+            {
+              "lowerBound": 268435456,
+              "count": 0
+            },
+            {
+              "lowerBound": 1073741824,
+              "count": 0
+            }
+          ],
+          "sbeNumPlans": [
+            {
+              "lowerBound": 0,
+              "count": 0
+            },
+            {
+              "lowerBound": 2,
+              "count": 0
+            },
+            {
+              "lowerBound": 4,
+              "count": 0
+            },
+            {
+              "lowerBound": 8,
+              "count": 0
+            },
+            {
+              "lowerBound": 16,
+              "count": 0
+            },
+            {
+              "lowerBound": 32,
+              "count": 0
+            }
+          ],
+          "sbeNumReads": [
+            {
+              "lowerBound": 0,
+              "count": 0
+            },
+            {
+              "lowerBound": 128,
+              "count": 0
+            },
+            {
+              "lowerBound": 256,
+              "count": 0
+            },
+            {
+              "lowerBound": 512,
+              "count": 0
+            },
+            {
+              "lowerBound": 1024,
+              "count": 0
+            },
+            {
+              "lowerBound": 2048,
+              "count": 0
+            },
+            {
+              "lowerBound": 4096,
+              "count": 0
+            },
+            {
+              "lowerBound": 8192,
+              "count": 0
+            },
+            {
+              "lowerBound": 16384,
+              "count": 0
+            },
+            {
+              "lowerBound": 32768,
+              "count": 0
+            }
+          ]
+        }
+      },
+      "planCache": {
+        "totalQueryShapes": 0,
+        "totalSizeEstimateBytes": 0,
+        "classic": {
+          "hits": 0,
+          "misses": 3,
+          "replanned": 0,
+          "skipped": 38
+        },
+        "sbe": {
+          "hits": 0,
+          "misses": 0,
+          "replanned": 0,
+          "skipped": 0
+        }
+      },
+      "queryFramework": {
+        "aggregate": {
+          "classicHybrid": 0,
+          "classicOnly": 8,
+          "cqf": 0,
+          "sbeHybrid": 0,
+          "sbeOnly": 3
+        },
+        "find": {
+          "classic": 31,
+          "cqf": 0,
+          "sbe": 0
+        }
+      },
+      "setWindowFields": {
+        "spilledBytes": 0,
+        "spilledRecords": 0,
+        "spills": 0
+      },
+      "sort": {
+        "spillToDisk": 0,
+        "spillToDiskBytes": 0,
+        "totalBytesSorted": 234,
+        "totalKeysSorted": 2
+      }
+    },
+    "queryExecutor": {
+      "scanned": 4,
+      "scannedObjects": 6,
+      "collectionScans": {
+        "nonTailable": 1,
+        "total": 1
+      },
+      "profiler": {
+        "collectionScans": {
+          "nonTailable": 0,
+          "tailable": 0,
+          "total": 0
+        }
+      }
+    },
+    "queryStats": {
+      "maxSizeBytes": 20562575,
+      "numEntries": 0,
+      "numEvicted": 0,
+      "numHmacApplicationErrors": 0,
+      "numPartitions": 12,
+      "numQueryStatsStoreWriteErrors": 0,
+      "numRateLimitedRequests": 0,
+      "queryStatsStoreSizeEstimateBytes": 0
+    },
+    "repl": {
+      "buffer": {
+        "write": {
+          "count": 0,
+          "sizeBytes": 0,
+          "maxSizeBytes": 268435456
+        },
+        "apply": {
+          "count": 0,
+          "sizeBytes": 0,
+          "maxSizeBytes": 104857600,
+          "maxCount": 10000
+        }
+      },
+      "executor": {
+        "pool": {
+          "inProgressCount": 0
+        },
+        "queues": {
+          "networkInProgress": 0,
+          "sleepers": 0
+        },
+        "unsignaledEvents": 0,
+        "shuttingDown": false,
+        "networkInterface": "DEPRECATED: getDiagnosticString is deprecated in NetworkInterfaceTL"
+      },
+      "write": {
+        "batchSize": 0,
+        "batches": {
+          "num": 0,
+          "totalMillis": 0
+        }
+      },
+      "apply": {
+        "attemptsToBecomeSecondary": 1,
+        "batchSize": 0,
+        "batches": {
+          "num": 0,
+          "totalMillis": 0
+        },
+        "ops": 0
+      },
+      "initialSync": {
+        "completed": 0,
+        "failedAttempts": 0,
+        "failures": 0
+      },
+      "network": {
+        "bytes": 0,
+        "getmores": {
+          "num": 0,
+          "totalMillis": 0,
+          "numEmptyBatches": 0
+        },
+        "notPrimaryLegacyUnacknowledgedWrites": 0,
+        "notPrimaryUnacknowledgedWrites": 0,
+        "oplogFetcherHighestFetchedOptime": {},
+        "oplogFetcherLagSeconds": 0,
+        "oplogGetMoresProcessed": {
+          "num": 0,
+          "totalMillis": 0
+        },
+        "ops": 0,
+        "readersCreated": 0,
+        "replSetUpdatePosition": {
+          "num": 0
+        }
+      },
+      "reconfig": {
+        "numAutoReconfigsForRemovalOfNewlyAddedFields": 0
+      },
+      "stateTransition": {
+        "lastStateTransition": "stepUp",
+        "totalOperationsKilled": 0,
+        "totalOperationsRunning": 3
+      },
+      "syncSource": {
+        "numSelections": 1,
+        "numSyncSourceChangesDueToSignificantlyCloserNode": 0,
+        "numTimesChoseDifferent": 0,
+        "numTimesChoseSame": 0,
+        "numTimesCouldNotFind": 1
+      },
+      "waiters": {
+        "numReplCoordMutexAcquisitionsInOplogServerStatus": 902,
+        "opTime": 0,
+        "replCoordMutexTotalWaitTimeInOplogServerStatusMillis": 0,
+        "replication": 0
+      }
+    },
+    "ttl": {
+      "collSubpassesIncreasedPriority": 0,
+      "deletedDocuments": 0,
+      "passes": 15,
+      "subPasses": 15
+    },
+    "wiredTiger": {
+      "recordStoreCursorBoundRetries": 0
+    }
+  },
+  "ok": 1,
+  "$clusterTime": {
+    "clusterTime": {
+      "$timestamp": {
+        "t": 1795862076,
+        "i": 1
+      }
+    },
+    "signature": {
+      "hash": {
+        "$binary": {
+          "base64": "AAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+          "subType": "00"
+        }
+      },
+      "keyId": 0
+    }
+  },
+  "operationTime": {
+    "$timestamp": {
+      "t": 1795862076,
+      "i": 1
+    }
+  }
+}

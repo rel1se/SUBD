@@ -1,0 +1,35 @@
+Сессия A
+BEGIN ISOLATION LEVEL REPEATABLE READ;
+BEGIN
+SELECT status FROM students WHERE id=1;
+     status     
+----------------
+ academic_leave
+(1 row)
+
+
+Сессия B
+BEGIN;
+BEGIN
+UPDATE students SET status='active' WHERE id=1;
+UPDATE 1
+COMMIT;
+COMMIT
+
+Сессия A
+SELECT status FROM students WHERE id=1;
+     status     
+----------------
+ academic_leave
+(1 row)
+
+COMMIT;
+COMMIT
+
+Сессия A
+SELECT status FROM students WHERE id=1;
+ status 
+--------
+ active
+(1 row)
+

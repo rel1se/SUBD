@@ -1,0 +1,37 @@
+Database botoev_5
+departments: 3
+groups: 3
+teachers: 3
+disciplines: 3
+students: 3
+grade_sheets: 3
+timetable: 3
+{
+  _id: 1,
+  full_name: 'Ботоев В. П.',
+  email: 'botoev@example.org',
+  group_id: 1,
+  status: 'active',
+  card: {
+    number: 'CARD-2025-1',
+    issued_on: ISODate('2025-09-01T00:00:00.000Z'),
+    expires_on: ISODate('2029-08-31T00:00:00.000Z')
+  }
+}
+{
+  _id: 1,
+  name: 'ИКМО-06-25',
+  department_id: 1,
+  curriculum: [
+    {
+      discipline_id: 1,
+      semester: 3
+    },
+    {
+      discipline_id: 2,
+      semester: 3
+    }
+  ]
+}
+EXPECTED duplicate email: 11000
+EXPECTED validator: 121

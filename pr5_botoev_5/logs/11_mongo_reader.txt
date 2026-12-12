@@ -1,0 +1,17 @@
+{
+  authenticatedUsers: [
+    {
+      user: 'botoev_reader',
+      db: 'botoev_5'
+    }
+  ],
+  authenticatedUserRoles: [
+    {
+      role: 'read',
+      db: 'botoev_5'
+    }
+  ]
+}
+Студентов доступно: 3
+Ожидаемый отказ UPDATE: Unauthorized (13)
+Проверка MongoDB reader пройдена

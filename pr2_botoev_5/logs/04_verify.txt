@@ -1,0 +1,110 @@
+\set VERBOSITY verbose
+SET search_path=botoev_5;
+SET
+SELECT c.relname,c.relkind,t.spcname,c.reloptions FROM pg_class c
+JOIN pg_namespace n ON n.oid=c.relnamespace
+JOIN pg_tablespace t ON t.oid=c.reltablespace
+WHERE n.nspname='botoev_5' AND c.relkind IN ('r','i') ORDER BY c.relkind,c.relname;
+                        relname                        | relkind |    spcname    |   reloptions    
+-------------------------------------------------------+---------+---------------+-----------------
+ curriculum_pkey                                       | i       | university_ts | 
+ departments_code_key                                  | i       | university_ts | 
+ departments_pkey                                      | i       | university_ts | 
+ disciplines_code_key                                  | i       | university_ts | 
+ disciplines_pkey                                      | i       | university_ts | 
+ grade_sheets_pkey                                     | i       | university_ts | 
+ grade_sheets_student_id_discipline_id_assessed_on_key | i       | university_ts | 
+ student_cards_card_number_key                         | i       | university_ts | 
+ student_cards_pkey                                    | i       | university_ts | 
+ student_groups_name_key                               | i       | university_ts | 
+ student_groups_pkey                                   | i       | university_ts | 
+ students_email_key                                    | i       | university_ts | 
+ students_pkey                                         | i       | university_ts | 
+ teachers_pkey                                         | i       | university_ts | 
+ timetable_group_id_starts_at_key                      | i       | university_ts | 
+ timetable_pkey                                        | i       | university_ts | 
+ timetable_teacher_id_starts_at_key                    | i       | university_ts | 
+ curriculum                                            | r       | university_ts | 
+ departments                                           | r       | university_ts | 
+ disciplines                                           | r       | university_ts | 
+ grade_sheets                                          | r       | university_ts | 
+ student_cards                                         | r       | university_ts | 
+ student_groups                                        | r       | university_ts | 
+ students                                              | r       | university_ts | {fillfactor=70}
+ teachers                                              | r       | university_ts | 
+ timetable                                             | r       | university_ts | 
+(26 rows)
+
+SELECT pg_tablespace_location(oid) FROM pg_tablespace WHERE spcname='university_ts';
+   pg_tablespace_location   
+----------------------------
+ /mnt/storage/university_ts
+(1 row)
+
+SELECT pg_relation_filepath('botoev_5.students');
+            pg_relation_filepath             
+---------------------------------------------
+ pg_tblspc/16385/PG_17_202406281/16384/16437
+(1 row)
+
+SELECT conname,contype FROM pg_constraint WHERE conrelid='botoev_5.student_cards'::regclass;
+            conname            | contype 
+-------------------------------+---------
+ student_cards_check           | c
+ student_cards_pkey            | p
+ student_cards_card_number_key | u
+ student_cards_student_id_fkey | f
+(4 rows)
+
+SELECT s.full_name,g.name,c.card_number FROM students s JOIN student_groups g ON g.id=s.group_id JOIN student_cards c ON c.student_id=s.id ORDER BY s.id;
+  full_name   |    name    | card_number 
+--------------+------------+-------------
+ Ботоев В. П. | ИКМО-06-25 | CARD-2025-1
+ Иванов И. И. | ИКМО-02-25 | CARD-2025-2
+ Петров П. П. | ИКМО-03-25 | CARD-2025-3
+(3 rows)
+
+BEGIN;
+BEGIN
+INSERT INTO students(full_name,email,group_id) VALUES ('Test','botoev@example.org',1);
+psql:/scripts/04_verify.sql:12: ERROR:  23505: duplicate key value violates unique constraint "students_email_key"
+DETAIL:  Key (email)=(botoev@example.org) already exists.
+SCHEMA NAME:  botoev_5
+TABLE NAME:  students
+CONSTRAINT NAME:  students_email_key
+LOCATION:  _bt_check_unique, nbtinsert.c:666
+ROLLBACK;
+ROLLBACK
+BEGIN;
+BEGIN
+INSERT INTO students(full_name,email,group_id) VALUES ('Test','valid@example.org',999);
+psql:/scripts/04_verify.sql:15: ERROR:  23503: insert or update on table "students" violates foreign key constraint "students_group_id_fkey"
+DETAIL:  Key (group_id)=(999) is not present in table "student_groups".
+SCHEMA NAME:  botoev_5
+TABLE NAME:  students
+CONSTRAINT NAME:  students_group_id_fkey
+LOCATION:  ri_ReportViolation, ri_triggers.c:2654
+ROLLBACK;
+ROLLBACK
+BEGIN;
+BEGIN
+UPDATE students SET status='wrong' WHERE id=1;
+psql:/scripts/04_verify.sql:18: ERROR:  23514: new row for relation "students" violates check constraint "students_status_check"
+DETAIL:  Failing row contains (1, Ботоев В. П., botoev@example.org, 1, wrong, 2026-11-28 11:08:44.150089+00).
+SCHEMA NAME:  botoev_5
+TABLE NAME:  students
+CONSTRAINT NAME:  students_status_check
+LOCATION:  ExecConstraints, execMain.c:2090
+ROLLBACK;
+ROLLBACK
+BEGIN;
+BEGIN
+INSERT INTO student_cards VALUES(1,'OTHER','2025-09-01','2029-08-31');
+psql:/scripts/04_verify.sql:21: ERROR:  23505: duplicate key value violates unique constraint "student_cards_pkey"
+DETAIL:  Key (student_id)=(1) already exists.
+SCHEMA NAME:  botoev_5
+TABLE NAME:  student_cards
+CONSTRAINT NAME:  student_cards_pkey
+LOCATION:  _bt_check_unique, nbtinsert.c:666
+ROLLBACK;
+ROLLBACK

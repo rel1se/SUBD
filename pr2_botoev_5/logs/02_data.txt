@@ -1,0 +1,24 @@
+SET
+INSERT 0 0
+INSERT 0 0
+UPDATE 1
+INSERT 0 0
+INSERT 0 0
+INSERT 0 0
+INSERT 0 0
+INSERT 0 0
+INSERT 0 0
+INSERT 0 0
+    relation    | count 
+----------------+-------
+ departments    |     3
+ student_groups |     3
+ teachers       |     3
+ disciplines    |     3
+ students       |     3
+ student_cards  |     3
+ curriculum     |     5
+ grade_sheets   |     3
+ timetable      |     3
+(9 rows)
+

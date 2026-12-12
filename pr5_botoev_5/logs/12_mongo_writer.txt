@@ -1,0 +1,32 @@
+{
+  authenticatedUsers: [
+    {
+      user: 'botoev_writer',
+      db: 'botoev_5'
+    }
+  ],
+  authenticatedUserRoles: [
+    {
+      role: 'readWrite',
+      db: 'botoev_5'
+    }
+  ]
+}
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 1,
+  upsertedCount: 0
+}
+{
+  _id: 1,
+  full_name: 'Ботоев В. П.',
+  skills: [
+    'SQL',
+    'Python',
+    'MongoDB'
+  ]
+}
+Ожидаемый отказ createUser: Unauthorized (13)
+Исходные навыки восстановлены. Проверка MongoDB writer пройдена

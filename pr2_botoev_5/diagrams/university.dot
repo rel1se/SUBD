@@ -1,0 +1,26 @@
+digraph University {
+ graph [rankdir=TB, bgcolor="white", nodesep=0.5, ranksep=0.8, splines=polyline];
+ node [shape=record, fontname="Arial", fontsize=17, style=filled, fillcolor="#f4f7fa", margin="0.15,0.10"];
+ edge [fontname="Arial",fontsize=15,color="#35536d",arrowsize=0.7];
+ departments [label="{departments|PK id : smallint\lUQ code : varchar(12)\lname : text\l}"];
+ student_groups [label="{student_groups|PK id : integer\lUQ name : varchar(20)\lFK department_id : smallint\l}"];
+ teachers [label="{teachers|PK id : integer\lfull_name : text\lFK department_id : smallint\l}"];
+ disciplines [label="{disciplines|PK id : integer\lUQ code : varchar(12)\lname : text\lcredits : numeric(4,1)\l}"];
+ students [label="{students|PK id : integer\lfull_name : text\lUQ email : varchar(254)\lFK group_id : integer\lstatus : text\lstatus_changed_at : timestamptz\l}"];
+ student_cards [label="{student_cards|PK FK student_id : integer\lUQ card_number : varchar(20)\lissued_on : date\lexpires_on : date\l}"];
+ curriculum [label="{curriculum|PK FK group_id : integer\lPK FK discipline_id : integer\lsemester : smallint\l}"];
+ grade_sheets [label="{grade_sheets|PK id : bigint\lFK student_id : integer\lFK discipline_id : integer\lFK teacher_id : integer\lassessed_on : date\lgrade : smallint\lUQ student_id, discipline_id, assessed_on\l}"];
+ timetable [label="{timetable|PK id : bigint\lFK group_id : integer\lFK discipline_id : integer\lFK teacher_id : integer\lstarts_at : timestamptz\lroom : varchar(20)\lUQ group_id, starts_at\lUQ teacher_id, starts_at\l}"];
+ departments -> student_groups [label="1 : M"];
+ departments -> teachers [label="1 : M"];
+ student_groups -> students [label="1 : M"];
+ students -> student_cards [label="1 : 0..1"];
+ student_groups -> curriculum [label="1 : M"];
+ disciplines -> curriculum [label="1 : M"];
+ students -> grade_sheets [label="1 : M"];
+ teachers -> grade_sheets [label="1 : M"];
+ disciplines -> grade_sheets [label="1 : M"];
+ student_groups -> timetable [label="1 : M"];
+ teachers -> timetable [label="1 : M"];
+ disciplines -> timetable [label="1 : M"];
+}

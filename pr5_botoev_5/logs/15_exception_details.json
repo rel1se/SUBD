@@ -1,0 +1,26 @@
+[
+  {
+    "test_name": "Нет студента",
+    "caught_by": "WHEN no_data_found",
+    "error_code": "P0002",
+    "message": "Студент с началом e-mail \"missing\" не найден",
+    "detail": "",
+    "hint": "Проверьте адрес или введите только его начало"
+  },
+  {
+    "test_name": "Несколько студентов",
+    "caught_by": "WHEN too_many_rows",
+    "error_code": "P0003",
+    "message": "Под запрос подходит несколько студентов",
+    "detail": "Найдены: botoev@example.org, ivanov@example.org, petrov@example.org",
+    "hint": "Введите адрес точнее"
+  },
+  {
+    "test_name": "Студент неактивен",
+    "caught_by": "WHEN SQLSTATE UC001",
+    "error_code": "UC001",
+    "message": "Нельзя выставить оценку неактивному студенту",
+    "detail": "Студент 1, статус academic_leave",
+    "hint": "Проверьте статус студента в деканате"
+  }
+]

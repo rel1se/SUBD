@@ -1,0 +1,75 @@
+MongoDB 8.0.38; database = botoev_5
+Коллекции предметной области
+[
+  'timetable',
+  'disciplines',
+  'departments',
+  'student_groups',
+  'students',
+  'teachers',
+  'grade_sheets'
+]
+db.serverStatus().storageEngine
+{
+  name: 'wiredTiger',
+  supportsCommittedReads: true,
+  oldestRequiredTimestampForCrashRecovery: Timestamp({ t: 1795861216, i: 1 }),
+  supportsPendingDrops: true,
+  dropPendingIdents: Long('0'),
+  supportsSnapshotReadConcern: true,
+  readOnly: false,
+  persistent: true,
+  backupCursorOpen: false
+}
+db.serverStatus().wiredTiger.log — selected counters
+log bytes written = 124544
+log write operations = 402
+log sync operations = 82
+getDefaultRWConcern
+{
+  defaultReadConcern: {
+    level: 'local'
+  },
+  defaultWriteConcern: {
+    w: 'majority',
+    wtimeout: 0
+  },
+  defaultWriteConcernSource: 'implicit',
+  defaultReadConcernSource: 'implicit',
+  localUpdateWallClockTime: ISODate('2026-11-28T10:20:55.166Z'),
+  ok: 1,
+  '$clusterTime': {
+    clusterTime: Timestamp({ t: 1795861255, i: 14 }),
+    signature: {
+      hash: Binary.createFromBase64('AAAAAAAAAAAAAAAAAAAAAAAAAAA=', 0),
+      keyId: Long('0')
+    }
+  },
+  operationTime: Timestamp({ t: 1795861255, i: 14 })
+}
+updateOne, writeConcern {w:"majority",j:true,wtimeout:5000}
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 1,
+  upsertedCount: 0
+}
+find, readConcern majority
+[
+  {
+    _id: 1,
+    full_name: 'Ботоев В. П.',
+    group_id: 1,
+    status: 'academic_leave'
+  }
+]
+getCmdLineOpts
+{
+  net: {
+    bindIp: '*'
+  },
+  replication: {
+    replSet: 'rs0'
+  }
+}

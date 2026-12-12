@@ -1,0 +1,32 @@
+Сессия A
+BEGIN ISOLATION LEVEL SERIALIZABLE;
+BEGIN
+SELECT status FROM students WHERE id=2;
+ status 
+--------
+ active
+(1 row)
+
+
+Сессия B
+BEGIN ISOLATION LEVEL SERIALIZABLE;
+BEGIN
+SELECT status FROM students WHERE id=2;
+ status 
+--------
+ active
+(1 row)
+
+
+Сессия A
+UPDATE students SET status='academic_leave' WHERE id=2;
+UPDATE 1
+
+Сессия A
+COMMIT;
+COMMIT
+
+Сессия B (ожидание UPDATE завершилось после COMMIT сессии A)
+UPDATE students SET status='graduated' WHERE id=2;
+ERROR:  40001: could not serialize access due to concurrent update
+LOCATION:  ExecUpdate, nodeModifyTable.c:2423

@@ -1,0 +1,32 @@
+name: pr5_botoev_5
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: botoev_5
+      POSTGRES_PASSWORD: pr5_local_password
+    ports: ["127.0.0.1:${PR5_PG_PORT:-55437}:5432"]
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+      - pg_tablespace:/mnt/storage
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d botoev_5"]
+      interval: 3s
+      timeout: 3s
+      retries: 40
+  mongo:
+    image: mongo:8.0
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: pr5_admin
+      MONGO_INITDB_ROOT_PASSWORD: pr5_admin_password
+    ports: ["127.0.0.1:${PR5_MONGO_PORT:-27027}:27017"]
+    volumes: ["mongo_data:/data/db"]
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "quit(db.adminCommand('ping').ok ? 0 : 1)"]
+      interval: 3s
+      timeout: 5s
+      retries: 40
+volumes:
+  pg_data:
+  pg_tablespace:
+  mongo_data:

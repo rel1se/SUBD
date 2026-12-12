@@ -1,0 +1,57 @@
+\set ON_ERROR_STOP on
+ALTER TABLE botoev_5.students ADD COLUMN IF NOT EXISTS skills text[]
+    NOT NULL DEFAULT '{}' CHECK (skills <@ ARRAY['SQL','Python','MongoDB']);
+ALTER TABLE
+UPDATE botoev_5.students SET skills=CASE id
+    WHEN 1 THEN ARRAY['SQL','Python']
+    WHEN 2 THEN ARRAY['SQL','MongoDB']
+    WHEN 3 THEN ARRAY['Python','MongoDB'] END
+WHERE id BETWEEN 1 AND 3;
+UPDATE 3
+CREATE INDEX IF NOT EXISTS students_skills_gin
+ON botoev_5.students USING gin(skills);
+CREATE INDEX
+SELECT full_name,skills FROM botoev_5.students ORDER BY id;
+  full_name   |      skills      
+--------------+------------------
+ Ботоев В. П. | {SQL,Python}
+ Иванов И. И. | {SQL,MongoDB}
+ Петров П. П. | {Python,MongoDB}
+(3 rows)
+
+SELECT s.full_name,u.skill FROM botoev_5.students s
+CROSS JOIN LATERAL unnest(s.skills) AS u(skill) ORDER BY s.id,u.skill;
+  full_name   |  skill  
+--------------+---------
+ Ботоев В. П. | Python
+ Ботоев В. П. | SQL
+ Иванов И. И. | MongoDB
+ Иванов И. И. | SQL
+ Петров П. П. | MongoDB
+ Петров П. П. | Python
+(6 rows)
+
+SELECT u.skill,array_agg(s.full_name ORDER BY s.id) AS students
+FROM botoev_5.students s CROSS JOIN LATERAL unnest(s.skills) AS u(skill)
+GROUP BY u.skill ORDER BY u.skill;
+  skill  |            students             
+---------+---------------------------------
+ MongoDB | {"Иванов И. И.","Петров П. П."}
+ Python  | {"Ботоев В. П.","Петров П. П."}
+ SQL     | {"Ботоев В. П.","Иванов И. И."}
+(3 rows)
+
+SELECT full_name FROM botoev_5.students WHERE 'SQL'=ANY(skills) ORDER BY id;
+  full_name   
+--------------
+ Ботоев В. П.
+ Иванов И. И.
+(2 rows)
+
+SELECT full_name FROM botoev_5.students
+WHERE skills @> ARRAY['SQL','Python'] ORDER BY id;
+  full_name   
+--------------
+ Ботоев В. П.
+(1 row)
+

@@ -1,0 +1,27 @@
+Средняя оценка за ноябрь 2026
+{
+  average_grade: Decimal128('4.00'),
+  grades: 3
+}
+Пустой период
+{
+  average_grade: Decimal128('0.00'),
+  grades: 0
+}
+Средние оценки по студентам
+[
+  {
+    _id: 1,
+    average_grade: 5
+  },
+  {
+    _id: 2,
+    average_grade: 4
+  },
+  {
+    _id: 3,
+    average_grade: 3
+  }
+]
+Проверки MongoDB пройдены
+METRICS_JSON={"november":{"average_grade":{"$numberDecimal":"4.00"},"grades":3},"empty":{"average_grade":{"$numberDecimal":"0.00"},"grades":0}}

@@ -1,0 +1,9 @@
+ Container pr5_botoev_5-mongo-1 Running 
+ Container pr5_botoev_5-postgres-1 Running 
+ Container pr5_botoev_5-mongo-1 Waiting 
+ Container pr5_botoev_5-postgres-1 Waiting 
+ Container pr5_botoev_5-mongo-1 Healthy 
+ Container pr5_botoev_5-postgres-1 Healthy 
+NAME                      IMAGE         COMMAND                  SERVICE    CREATED       STATUS                   PORTS
+pr5_botoev_5-mongo-1      mongo:8.0     "docker-entrypoint.s…"   mongo      13 days ago   Up 6 minutes (healthy)   127.0.0.1:27027->27017/tcp
+pr5_botoev_5-postgres-1   postgres:17   "docker-entrypoint.s…"   postgres   13 days ago   Up 6 minutes (healthy)   127.0.0.1:55437->5432/tcp

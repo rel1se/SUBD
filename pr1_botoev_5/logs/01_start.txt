@@ -1,0 +1,11 @@
+$ docker compose ps
+NAME                      IMAGE              COMMAND                  SERVICE    CREATED              STATUS                        PORTS
+pr1_botoev_5-mongo-1      mongo:8.0          "docker-entrypoint.s…"   mongo      About a minute ago   Up About a minute             127.0.0.1:27025->27017/tcp
+pr1_botoev_5-pgadmin-1    dpage/pgadmin4:9   "/entrypoint.sh"         pgadmin    32 seconds ago       Up 31 seconds                 127.0.0.1:5055->80/tcp
+pr1_botoev_5-postgres-1   postgres:17        "docker-entrypoint.s…"   postgres   About a minute ago   Up About a minute (healthy)   127.0.0.1:55435->5432/tcp
+
+$ docker compose exec -T postgres psql --version
+psql (PostgreSQL) 17.12 (Debian 17.12-1.pgdg13+1)
+
+$ docker compose exec -T mongo mongosh --version
+2.14.3

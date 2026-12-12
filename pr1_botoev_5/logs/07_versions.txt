@@ -1,0 +1,13 @@
+Сессия A
+SELECT xmin,xmax,id,full_name,status FROM students WHERE id IN (1,2,3);
+ xmin | xmax | id |  full_name   |     status     
+------+------+----+--------------+----------------
+  922 |  928 |  3 | Студент 3    | active
+  924 |    0 |  1 | Ботоев В. П. | active
+  925 |    0 |  2 | Студент 2    | academic_leave
+(3 rows)
+
+
+Сессия A
+VACUUM (ANALYZE) students;
+VACUUM

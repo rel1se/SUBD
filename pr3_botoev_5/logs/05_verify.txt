@@ -1,0 +1,141 @@
+\set ON_ERROR_STOP on
+SELECT botoev_5.average_grade('2026-11-01','2026-12-01') AS november,
+       botoev_5.average_grade('2026-10-01','2026-11-01') AS empty_period;
+ november | empty_period 
+----------+--------------
+     4.00 |            0
+(1 row)
+
+SELECT * FROM botoev_5.student_results(1);
+ student_id |  full_name   | average_grade 
+------------+--------------+---------------
+          1 | Ботоев В. П. |          5.00
+(1 row)
+
+SELECT botoev_5.count_students(1) AS default_status,
+       botoev_5.count_students(p_status => 'active', p_group_id => 1) AS named,
+       botoev_5.count_students(1,'graduated') AS graduated;
+ default_status | named | graduated 
+----------------+-------+-----------
+              1 |     1 |         0
+(1 row)
+
+SELECT id, full_name FROM botoev_5.group_students_sql(1);
+ id |  full_name   
+----+--------------
+  1 | Ботоев В. П.
+(1 row)
+
+SELECT count(*) AS differences FROM (
+    (SELECT * FROM botoev_5.group_students_sql(1)
+     EXCEPT ALL SELECT * FROM botoev_5.group_students_pl(1))
+    UNION ALL
+    (SELECT * FROM botoev_5.group_students_pl(1)
+     EXCEPT ALL SELECT * FROM botoev_5.group_students_sql(1))
+) d;
+ differences 
+-------------
+           0
+(1 row)
+
+EXPLAIN (COSTS OFF)
+SELECT * FROM botoev_5.group_students_sql(1) WHERE id=1;
+                  QUERY PLAN                  
+----------------------------------------------
+ Index Scan using students_pkey on students s
+   Index Cond: (id = 1)
+   Filter: (group_id = 1)
+(3 rows)
+
+EXPLAIN (COSTS OFF)
+SELECT * FROM botoev_5.group_students_pl(1) WHERE id=1;
+             QUERY PLAN             
+------------------------------------
+ Function Scan on group_students_pl
+   Filter: (id = 1)
+(2 rows)
+
+SELECT botoev_5.get_student_brief(1) AS composite;
+                 composite                 
+-------------------------------------------
+ (1,"Ботоев В. П.",ИКМО-06-25,active,5.00)
+(1 row)
+
+SELECT * FROM botoev_5.get_student_brief(1);
+ student_id |  full_name   | group_name | status | average_grade 
+------------+--------------+------------+--------+---------------
+          1 | Ботоев В. П. | ИКМО-06-25 | active |          5.00
+(1 row)
+
+SELECT (botoev_5.get_student_brief(1)).average_grade AS average_grade;
+ average_grade 
+---------------
+          5.00
+(1 row)
+
+SELECT botoev_5.student_label(botoev_5.get_student_brief(1));
+                  student_label                  
+-------------------------------------------------
+ Ботоев В. П. | ИКМО-06-25 | средняя оценка 5.00
+(1 row)
+
+SELECT botoev_5.student_label(
+    ROW(10,'Тестовый студент','ИКМО-06-25','active',4.5)
+    ::botoev_5.student_brief) AS by_row;
+                       by_row                       
+----------------------------------------------------
+ Тестовый студент | ИКМО-06-25 | средняя оценка 4.5
+(1 row)
+
+BEGIN;
+BEGIN
+ALTER TABLE botoev_5.students ADD COLUMN pr3_note text;
+ALTER TABLE
+SELECT * FROM botoev_5.get_student_brief(1);
+ student_id |  full_name   | group_name | status | average_grade 
+------------+--------------+------------+--------+---------------
+          1 | Ботоев В. П. | ИКМО-06-25 | active |          5.00
+(1 row)
+
+ROLLBACK;
+ROLLBACK
+DO $$
+BEGIN
+    ASSERT botoev_5.average_grade('2026-11-01','2026-12-01') = 4.00;
+    ASSERT botoev_5.average_grade('2026-10-01','2026-11-01') = 0;
+    ASSERT botoev_5.count_students(1) = 1;
+    ASSERT (botoev_5.get_student_brief(1)).average_grade = 5.00;
+    BEGIN
+        PERFORM botoev_5.get_student_brief(-1);
+        RAISE EXCEPTION 'Ожидалась ошибка отсутствующего студента';
+    EXCEPTION WHEN SQLSTATE '22023' THEN
+        RAISE NOTICE 'Проверена ошибка 22023 для отсутствующего студента';
+    END;
+    BEGIN
+        PERFORM botoev_5.average_grade('2026-12-01','2026-11-01');
+        RAISE EXCEPTION 'Ожидалась ошибка периода';
+    EXCEPTION WHEN SQLSTATE '22023' THEN
+        RAISE NOTICE 'Проверена ошибка 22023 для обратного периода';
+    END;
+    RAISE NOTICE 'Все проверки функций пройдены';
+END;
+$$;
+psql:/pr3/05_verify.sql:51: NOTICE:  Проверена ошибка 22023 для отсутствующего студента
+psql:/pr3/05_verify.sql:51: NOTICE:  Проверена ошибка 22023 для обратного периода
+psql:/pr3/05_verify.sql:51: NOTICE:  Все проверки функций пройдены
+DO
+SELECT p.proname, l.lanname, p.provolatile, p.proretset
+FROM pg_proc p JOIN pg_namespace n ON n.oid=p.pronamespace
+JOIN pg_language l ON l.oid=p.prolang
+WHERE n.nspname='botoev_5' ORDER BY p.proname;
+      proname       | lanname | provolatile | proretset 
+--------------------+---------+-------------+-----------
+ average_grade      | plpgsql | s           | f
+ count_students     | plpgsql | s           | f
+ get_student_brief  | plpgsql | s           | f
+ group_students_pl  | plpgsql | s           | t
+ group_students_sql | sql     | s           | t
+ student_label      | plpgsql | i           | f
+ student_results    | plpgsql | s           | t
+(7 rows)
+

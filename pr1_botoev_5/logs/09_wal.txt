@@ -1,0 +1,91 @@
+Сессия A
+SHOW data_directory;
+      data_directory      
+--------------------------
+ /var/lib/postgresql/data
+(1 row)
+
+SELECT pg_current_wal_lsn();
+ pg_current_wal_lsn 
+--------------------
+ 0/1DB0C08
+(1 row)
+
+
+$ docker compose exec -T postgres ls -lh /var/lib/postgresql/data/pg_wal
+total 17M
+-rw------- 1 postgres postgres  16M Nov 28 10:20 000000010000000000000001
+drwx------ 2 postgres postgres 4.0K Nov 28 10:19 archive_status
+drwx------ 2 postgres postgres 4.0K Nov 28 10:19 summaries
+
+Сессия A
+SELECT pg_stat_clear_snapshot();
+ pg_stat_clear_snapshot 
+------------------------
+ 
+(1 row)
+
+SELECT buffers_clean,maxwritten_clean,buffers_alloc FROM pg_stat_bgwriter;
+ buffers_clean | maxwritten_clean | buffers_alloc 
+---------------+------------------+---------------
+             0 |                0 |          3157
+(1 row)
+
+SELECT num_timed,num_requested,buffers_written FROM pg_stat_checkpointer;
+ num_timed | num_requested | buffers_written 
+-----------+---------------+-----------------
+         0 |             1 |             931
+(1 row)
+
+SELECT wal_records,wal_fpi,wal_bytes FROM pg_stat_wal;
+ wal_records | wal_fpi | wal_bytes 
+-------------+---------+-----------
+       71543 |    1572 |  14180823
+(1 row)
+
+
+Сессия B
+UPDATE grade_sheets SET grade=CASE WHEN grade=5 THEN 4 ELSE 5 END;
+UPDATE 20000
+SELECT pg_stat_force_next_flush();
+ pg_stat_force_next_flush 
+--------------------------
+ 
+(1 row)
+
+
+Сессия A
+CHECKPOINT;
+CHECKPOINT
+
+Сессия A
+SELECT pg_stat_clear_snapshot();
+ pg_stat_clear_snapshot 
+------------------------
+ 
+(1 row)
+
+SELECT buffers_clean,maxwritten_clean,buffers_alloc FROM pg_stat_bgwriter;
+ buffers_clean | maxwritten_clean | buffers_alloc 
+---------------+------------------+---------------
+             0 |                0 |          3341
+(1 row)
+
+SELECT num_timed,num_requested,buffers_written FROM pg_stat_checkpointer;
+ num_timed | num_requested | buffers_written 
+-----------+---------------+-----------------
+         0 |             2 |            1559
+(1 row)
+
+SELECT wal_records,wal_fpi,wal_bytes FROM pg_stat_wal;
+ wal_records | wal_fpi | wal_bytes 
+-------------+---------+-----------
+      131836 |    1573 |  18721483
+(1 row)
+
+SELECT pg_current_wal_lsn();
+ pg_current_wal_lsn 
+--------------------
+ 0/2210070
+(1 row)
+

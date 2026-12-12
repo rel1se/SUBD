@@ -1,0 +1,24 @@
+name: pr2_botoev_5
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_PASSWORD: pr2_local_password
+      POSTGRES_DB: botoev_5
+    ports: ["127.0.0.1:55436:5432"]
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+      - pg_tablespace:/mnt/storage
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d botoev_5"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  mongo:
+    image: mongo:8.0
+    ports: ["127.0.0.1:27026:27017"]
+    volumes: ["mongo_data:/data/db"]
+volumes:
+  pg_data:
+  pg_tablespace:
+  mongo_data:

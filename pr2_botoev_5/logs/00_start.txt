@@ -1,0 +1,3 @@
+NAME                      IMAGE         COMMAND                  SERVICE    CREATED              STATUS                        PORTS
+pr2_botoev_5-mongo-1      mongo:8.0     "docker-entrypoint.s…"   mongo      About a minute ago   Up About a minute             127.0.0.1:27026->27017/tcp
+pr2_botoev_5-postgres-1   postgres:17   "docker-entrypoint.s…"   postgres   About a minute ago   Up About a minute (healthy)   127.0.0.1:55436->5432/tcp

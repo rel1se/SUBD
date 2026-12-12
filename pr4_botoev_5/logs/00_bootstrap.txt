@@ -1,0 +1,141 @@
+\set ON_ERROR_STOP on
+CREATE SCHEMA IF NOT EXISTS botoev_5;
+psql:/pr4_bootstrap/01_schema.sql:2: NOTICE:  schema "botoev_5" already exists, skipping
+CREATE SCHEMA
+SET search_path = botoev_5;
+SET
+SET default_tablespace = university_ts;
+SET
+CREATE TABLE IF NOT EXISTS departments (
+ id smallint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+ code varchar(12) NOT NULL UNIQUE, name text NOT NULL CHECK (btrim(name) <> '')
+);
+psql:/pr4_bootstrap/01_schema.sql:8: NOTICE:  relation "departments" already exists, skipping
+CREATE TABLE
+CREATE TABLE IF NOT EXISTS student_groups (
+ id integer GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+ name varchar(20) NOT NULL UNIQUE,
+ department_id smallint NOT NULL REFERENCES departments
+);
+psql:/pr4_bootstrap/01_schema.sql:13: NOTICE:  relation "student_groups" already exists, skipping
+CREATE TABLE
+CREATE TABLE IF NOT EXISTS teachers (
+ id integer GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+ full_name text NOT NULL CHECK (btrim(full_name) <> ''),
+ department_id smallint NOT NULL REFERENCES departments
+);
+psql:/pr4_bootstrap/01_schema.sql:18: NOTICE:  relation "teachers" already exists, skipping
+CREATE TABLE
+CREATE TABLE IF NOT EXISTS disciplines (
+ id integer GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+ code varchar(12) NOT NULL UNIQUE, name text NOT NULL,
+ credits numeric(4,1) NOT NULL CHECK (credits > 0 AND credits <= 60)
+);
+psql:/pr4_bootstrap/01_schema.sql:23: NOTICE:  relation "disciplines" already exists, skipping
+CREATE TABLE
+CREATE TABLE IF NOT EXISTS students (
+ id integer GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+ full_name text NOT NULL CHECK (btrim(full_name) <> ''),
+ email varchar(254) NOT NULL UNIQUE CHECK (email ~ '^[^@\s]+@[^@\s]+\.[^@\s]+$'),
+ group_id integer NOT NULL REFERENCES student_groups,
+ status text NOT NULL DEFAULT 'active' CHECK (status IN ('active','academic_leave','graduated')),
+ status_changed_at timestamptz NOT NULL DEFAULT now()
+) WITH (fillfactor=70);
+psql:/pr4_bootstrap/01_schema.sql:31: NOTICE:  relation "students" already exists, skipping
+CREATE TABLE
+CREATE TABLE IF NOT EXISTS student_cards (
+ student_id integer PRIMARY KEY REFERENCES students,
+ card_number varchar(20) NOT NULL UNIQUE,
+ issued_on date NOT NULL, expires_on date NOT NULL CHECK (expires_on > issued_on)
+);
+psql:/pr4_bootstrap/01_schema.sql:36: NOTICE:  relation "student_cards" already exists, skipping
+CREATE TABLE
+CREATE TABLE IF NOT EXISTS curriculum (
+ group_id integer REFERENCES student_groups,
+ discipline_id integer REFERENCES disciplines,
+ semester smallint NOT NULL CHECK (semester BETWEEN 1 AND 12),
+ PRIMARY KEY (group_id,discipline_id)
+);
+psql:/pr4_bootstrap/01_schema.sql:42: NOTICE:  relation "curriculum" already exists, skipping
+CREATE TABLE
+CREATE TABLE IF NOT EXISTS grade_sheets (
+ id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+ student_id integer NOT NULL REFERENCES students,
+ discipline_id integer NOT NULL REFERENCES disciplines,
+ teacher_id integer NOT NULL REFERENCES teachers,
+ assessed_on date NOT NULL DEFAULT CURRENT_DATE,
+ grade smallint NOT NULL CHECK (grade BETWEEN 2 AND 5),
+ UNIQUE (student_id,discipline_id,assessed_on)
+);
+psql:/pr4_bootstrap/01_schema.sql:51: NOTICE:  relation "grade_sheets" already exists, skipping
+CREATE TABLE
+CREATE TABLE IF NOT EXISTS timetable (
+ id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+ group_id integer NOT NULL REFERENCES student_groups,
+ discipline_id integer NOT NULL REFERENCES disciplines,
+ teacher_id integer NOT NULL REFERENCES teachers,
+ starts_at timestamptz NOT NULL,
+ room varchar(20) NOT NULL,
+ UNIQUE (group_id,starts_at), UNIQUE (teacher_id,starts_at)
+);
+psql:/pr4_bootstrap/01_schema.sql:60: NOTICE:  relation "timetable" already exists, skipping
+CREATE TABLE
+\set ON_ERROR_STOP on
+SET search_path=botoev_5;
+SET
+INSERT INTO departments(code,name) VALUES ('IIPPO','ИиППО'),('MATH','Математика'),('LANG','Иностранные языки') ON CONFLICT DO NOTHING;
+INSERT 0 0
+INSERT INTO student_groups(name,department_id) SELECT CASE WHEN id=1 THEN 'ИКМО-06-25' ELSE 'ИКМО-0'||id||'-25' END,id FROM departments ON CONFLICT DO NOTHING;
+INSERT 0 0
+UPDATE student_groups SET name='ИКМО-06-25' WHERE id=1;
+UPDATE 1
+INSERT INTO teachers(full_name,department_id) SELECT name||' — преподаватель',id FROM departments WHERE NOT EXISTS(SELECT FROM teachers);
+INSERT 0 0
+INSERT INTO disciplines(code,name,credits) VALUES ('DB','Базы данных',5.0),('MATH','Математика',4.5),('ENG','Английский язык',3.0) ON CONFLICT DO NOTHING;
+INSERT 0 0
+INSERT INTO students(full_name,email,group_id) VALUES ('Ботоев В. П.','botoev@example.org',1),('Иванов И. И.','ivanov@example.org',2),('Петров П. П.','petrov@example.org',3) ON CONFLICT DO NOTHING;
+INSERT 0 0
+INSERT INTO student_cards SELECT id,'CARD-2025-'||id,'2025-09-01','2029-08-31' FROM students ON CONFLICT DO NOTHING;
+INSERT 0 0
+INSERT INTO curriculum VALUES (1,1,3),(1,2,3),(2,1,3),(2,2,3),(3,3,3) ON CONFLICT DO NOTHING;
+INSERT 0 0
+INSERT INTO grade_sheets(student_id,discipline_id,teacher_id,assessed_on,grade) SELECT id,id,id,'2026-11-28',5 FROM students ON CONFLICT DO NOTHING;
+INSERT 0 0
+INSERT INTO timetable(group_id,discipline_id,teacher_id,starts_at,room) SELECT id,id,id,'2026-11-28 10:40+03','А-'||(300+id) FROM student_groups ON CONFLICT DO NOTHING;
+INSERT 0 0
+SELECT 'departments' AS relation,count(*) FROM departments
+UNION ALL SELECT 'student_groups',count(*) FROM student_groups
+UNION ALL SELECT 'teachers',count(*) FROM teachers
+UNION ALL SELECT 'disciplines',count(*) FROM disciplines
+UNION ALL SELECT 'students',count(*) FROM students
+UNION ALL SELECT 'student_cards',count(*) FROM student_cards
+UNION ALL SELECT 'curriculum',count(*) FROM curriculum
+UNION ALL SELECT 'grade_sheets',count(*) FROM grade_sheets
+UNION ALL SELECT 'timetable',count(*) FROM timetable;
+    relation    | count 
+----------------+-------
+ departments    |     3
+ student_groups |     3
+ teachers       |     3
+ disciplines    |     3
+ students       |     3
+ student_cards  |     3
+ curriculum     |     5
+ grade_sheets   |     3
+ timetable      |     3
+(9 rows)
+
+\set ON_ERROR_STOP on
+SET search_path = botoev_5;
+SET
+UPDATE grade_sheets SET grade = 6 - student_id
+WHERE student_id BETWEEN 1 AND 3 AND assessed_on = DATE '2026-11-28';
+UPDATE 3
+SELECT student_id, assessed_on, grade FROM grade_sheets ORDER BY student_id;
+ student_id | assessed_on | grade 
+------------+-------------+-------
+          1 | 2026-11-28  |     5
+          2 | 2026-11-28  |     4
+          3 | 2026-11-28  |     3
+(3 rows)
+
